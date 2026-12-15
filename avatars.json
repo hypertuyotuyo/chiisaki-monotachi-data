@@ -1,0 +1,1410 @@
+{
+  "version": 5,
+  "schema": "chiisaki-monotachi-id-only-no-images",
+  "note": "Text/ID metadata only (no copyrighted images). Thumbnails are fetched live in VRChat via VRCAvatarPedestal.SwitchAvatar(id).",
+  "avatars": [
+    {
+      "id": "avtr_cef3be45-f200-4537-892d-a91e9b41b2c4",
+      "name": "てすの ‐Tesuno₋",
+      "author": "ASGO",
+      "description": "tesuno sample",
+      "boothId": "9192175",
+      "variants": [
+        {
+          "id": "avtr_cef3be45-f200-4537-892d-a91e9b41b2c4",
+          "label": "通常",
+          "description": "tesuno sample"
+        },
+        {
+          "id": "avtr_116f820d-ce8f-41c7-ac3e-5cc4ba195ecb",
+          "label": "Garnet",
+          "description": "tesuno_Garnet_sample"
+        },
+        {
+          "id": "avtr_aed8e87e-4ec1-4f3f-ba00-989550480cc0",
+          "label": "Loading",
+          "description": "Loading..."
+        },
+        {
+          "id": "avtr_877bfcd7-dede-4b0b-8897-5bfdbd26d39f",
+          "label": "Pastel",
+          "description": "tesuno_Pastel_sample"
+        },
+        {
+          "id": "avtr_1164dbe8-cf75-4267-9735-2b168fb38087",
+          "label": "SnowBlue",
+          "description": "tesuno_SnowBlue_sample"
+        }
+      ]
+    },
+    {
+      "id": "avtr_093c98a9-6b41-4767-bee7-5fb97083f335",
+      "name": "NARCHE - ナーシュ",
+      "author": "ナストック",
+      "description": "AM13_Avatar_Narche",
+      "boothId": "7647772",
+      "variants": [
+        {
+          "id": "avtr_093c98a9-6b41-4767-bee7-5fb97083f335",
+          "label": "通常",
+          "description": "AM13_Avatar_Narche"
+        }
+      ]
+    },
+    {
+      "id": "avtr_c5dabbf4-6e90-41eb-854a-e3232fc09bc5",
+      "name": "りこりす",
+      "author": "sunny puff",
+      "description": "このアバターは試着用です。This is a sample avatar.",
+      "boothId": "8501525",
+      "variants": [
+        {
+          "id": "avtr_c5dabbf4-6e90-41eb-854a-e3232fc09bc5",
+          "label": "りこ",
+          "description": "このアバターは試着用です。This is a sample avatar."
+        },
+        {
+          "id": "avtr_1caf7b93-9eec-4b1a-8045-1bb94be20933",
+          "label": "りり",
+          "description": "このアバターは試着用です。This is a sample avatar."
+        }
+      ]
+    },
+    {
+      "id": "avtr_7ccbf966-5e3b-43e1-9fee-8dcca8e6b204",
+      "name": "サシミ＝ホーミィ -Sashimy Homyy-",
+      "author": "Drizveil",
+      "description": "SashimyHomyy_1P_Sample",
+      "boothId": "8351408",
+      "variants": [
+        {
+          "id": "avtr_7ccbf966-5e3b-43e1-9fee-8dcca8e6b204",
+          "label": "1P",
+          "description": "SashimyHomyy_1P_Sample"
+        },
+        {
+          "id": "avtr_ee0beed2-0086-4e56-a7fe-88a07366d3fb",
+          "label": "2P",
+          "description": "SashimyHomyy_2P_Sample"
+        }
+      ]
+    },
+    {
+      "id": "avtr_b051960f-af88-416f-81cd-cdc7e9920dda",
+      "name": "シィ-Xi-",
+      "author": "Drizveil",
+      "description": "Xi_Sample",
+      "boothId": "5805166",
+      "variants": [
+        {
+          "id": "avtr_b051960f-af88-416f-81cd-cdc7e9920dda",
+          "label": "通常",
+          "description": "Xi_Sample"
+        }
+      ]
+    },
+    {
+      "id": "avtr_5c4b618e-ef32-40ad-82f1-11fca60f76bf",
+      "name": "ホオズキ",
+      "author": "T.GardeN",
+      "description": "Hozuki_Vket",
+      "boothId": "3978365",
+      "variants": [
+        {
+          "id": "avtr_5c4b618e-ef32-40ad-82f1-11fca60f76bf",
+          "label": "通常",
+          "description": "Hozuki_Vket"
+        }
+      ]
+    },
+    {
+      "id": "avtr_48f6c1bf-3194-45f1-8646-78924bf57291",
+      "name": "『懶貓子』-Rumi-",
+      "author": "CodeAldnoah",
+      "description": "codealdnoah.booth.pm / Rumi Sample Avatar - Vket2022Winter",
+      "boothId": "4272738",
+      "variants": [
+        {
+          "id": "avtr_48f6c1bf-3194-45f1-8646-78924bf57291",
+          "label": "通常",
+          "description": "codealdnoah.booth.pm / Rumi Sample Avatar - Vket2022Winter"
+        }
+      ]
+    },
+    {
+      "id": "avtr_d9a3732f-4fb4-4d1a-af1c-7bd6a2fdd46a",
+      "name": "Applicetty/アプリケッティ",
+      "author": "おばけのロロ",
+      "description": "https˸//obakenororo.booth.pm/items/8132188",
+      "boothId": "8808169",
+      "variants": [
+        {
+          "id": "avtr_d9a3732f-4fb4-4d1a-af1c-7bd6a2fdd46a",
+          "label": "通常",
+          "description": "https˸//obakenororo.booth.pm/items/8132188"
+        }
+      ]
+    },
+    {
+      "id": "avtr_88610082-0e01-434f-bdb8-a2929cb2af6c",
+      "name": "邪竜メルヴィ",
+      "author": "なりきり本舗",
+      "description": "邪竜メルヴィ_Sample by なりきり本舗 - an avatar on VRChat",
+      "boothId": "8727844",
+      "variants": [
+        {
+          "id": "avtr_88610082-0e01-434f-bdb8-a2929cb2af6c",
+          "label": "通常",
+          "description": "邪竜メルヴィ_Sample by なりきり本舗 - an avatar on VRChat"
+        }
+      ]
+    },
+    {
+      "id": "avtr_76197718-2bc6-479a-bfe4-3bc0ba75745d",
+      "name": "さばみ",
+      "author": "NekoNoNaguriai",
+      "description": "スカジャンと大きなおさげがトレードマークの可愛いネコミミの女の子！ 好評発売中！",
+      "boothId": "7737255",
+      "variants": [
+        {
+          "id": "avtr_76197718-2bc6-479a-bfe4-3bc0ba75745d",
+          "label": "通常",
+          "description": "スカジャンと大きなおさげがトレードマークの可愛いネコミミの女の子！ 好評発売中！"
+        }
+      ]
+    },
+    {
+      "id": "avtr_40a7752e-3988-43b8-b765-dd69fa9b09da",
+      "name": "ヴォルカ",
+      "author": "NekoNoNaguriai",
+      "description": "オリジナル3Dモデル『ヴォルカ』 マグマ×狼がモチーフの女の子ですǃBoothにて好評販売中ǃǃ",
+      "boothId": "8420887",
+      "variants": [
+        {
+          "id": "avtr_40a7752e-3988-43b8-b765-dd69fa9b09da",
+          "label": "通常",
+          "description": "オリジナル3Dモデル『ヴォルカ』 マグマ×狼がモチーフの女の子ですǃBoothにて好評販売中ǃǃ"
+        }
+      ]
+    },
+    {
+      "id": "avtr_2c93da57-3455-4d2b-a209-459cafd00c1c",
+      "name": "クロノティルカ-Clonotilca-",
+      "author": "ねのくに",
+      "description": "ねのくにより販売予定の「クロノティルカ-Clonotilca」Sampleです。",
+      "boothId": "8495318",
+      "variants": [
+        {
+          "id": "avtr_2c93da57-3455-4d2b-a209-459cafd00c1c",
+          "label": "通常",
+          "description": "ねのくにより販売予定の「クロノティルカ-Clonotilca」Sampleです。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_01669a10-07e1-49f6-9ad3-1fac17a330a5",
+      "name": "TICO",
+      "author": "PEPAKO SHOP",
+      "description": "TICO",
+      "boothId": "8333791",
+      "variants": [
+        {
+          "id": "avtr_01669a10-07e1-49f6-9ad3-1fac17a330a5",
+          "label": "通常",
+          "description": "TICO"
+        }
+      ]
+    },
+    {
+      "id": "avtr_01669a10-07e1-49f6-9ad3-1fac17a330a5",
+      "name": "AKI",
+      "author": "PEPAKO SHOP",
+      "description": "TICO",
+      "boothId": "7661273",
+      "variants": [
+        {
+          "id": "avtr_01669a10-07e1-49f6-9ad3-1fac17a330a5",
+          "label": "通常",
+          "description": "TICO"
+        }
+      ]
+    },
+    {
+      "id": "avtr_8ce3fb4e-c69a-4344-807c-bd8ab5be351c",
+      "name": "Hustea ハスティー",
+      "author": "SALON.",
+      "description": "シベリアンハスキー×紅茶モチーフの仔犬『ハスティー』のサンプルです。 https˸//salondot.booth.pm/",
+      "boothId": "8493617",
+      "variants": [
+        {
+          "id": "avtr_8ce3fb4e-c69a-4344-807c-bd8ab5be351c",
+          "label": "通常",
+          "description": "シベリアンハスキー×紅茶モチーフの仔犬『ハスティー』のサンプルです。 https˸//salondot.booth.pm/"
+        },
+        {
+          "id": "avtr_b8ae1e0d-554f-4c8d-883b-9bda47c40c5b",
+          "label": "EarlGrey",
+          "description": "シベリアンハスキー×紅茶モチーフの仔犬『ハスティー』のサンプルです。 https˸//salondot.booth.pm/"
+        },
+        {
+          "id": "avtr_2903a1d1-e02a-49b5-a3c1-e6be2fd9d7c4",
+          "label": "SakuraLatte",
+          "description": "シベリアンハスキー×紅茶モチーフの仔犬『ハスティー』のサンプルです。https˸//salondot.booth.pm/"
+        },
+        {
+          "id": "avtr_2f52bfe8-a7c4-48fa-ab12-1a9b1c31ddf3",
+          "label": "VanillaMilk",
+          "description": "シベリアンハスキー×紅茶モチーフの仔犬『ハスティー』のサンプルです。https˸//salondot.booth.pm/"
+        }
+      ]
+    },
+    {
+      "id": "avtr_6a8138d7-72b7-4027-beee-737d2204a29b",
+      "name": "いたずら大好き「ワタネ」ちゃん",
+      "author": "TUMEKIRIYA（つめきり屋）",
+      "description": "https˸//tumekiri.booth.pm/",
+      "boothId": "8586788",
+      "variants": [
+        {
+          "id": "avtr_6a8138d7-72b7-4027-beee-737d2204a29b",
+          "label": "通常",
+          "description": "https˸//tumekiri.booth.pm/"
+        }
+      ]
+    },
+    {
+      "id": "avtr_72074627-7a74-4f52-9220-91b6d05bb56f",
+      "name": "ぽわり",
+      "author": "なっふな堂",
+      "description": "なっふな堂新作アバター「ぽわり」sampleアバター",
+      "boothId": "8352244",
+      "variants": [
+        {
+          "id": "avtr_72074627-7a74-4f52-9220-91b6d05bb56f",
+          "label": "通常",
+          "description": "なっふな堂新作アバター「ぽわり」sampleアバター"
+        }
+      ]
+    },
+    {
+      "id": "avtr_cf427f9c-ff3d-4496-9e6b-5421737714a4",
+      "name": "ふたごのるまころ",
+      "author": "てぐらるしょっぷ",
+      "description": "るまsample",
+      "boothId": "7931555",
+      "variants": [
+        {
+          "id": "avtr_cf427f9c-ff3d-4496-9e6b-5421737714a4",
+          "label": "るま",
+          "description": "るまsample"
+        },
+        {
+          "id": "avtr_a107f378-2117-41db-b745-09241df8e03e",
+          "label": "ころ",
+          "description": "ころsample"
+        }
+      ]
+    },
+    {
+      "id": "avtr_ff5fdaad-2421-40d7-9fe7-8638b6d02905",
+      "name": "ことうか -Kotouka-",
+      "author": "てぐらるしょっぷ",
+      "description": "Loading...",
+      "boothId": "8908108",
+      "variants": [
+        {
+          "id": "avtr_ff5fdaad-2421-40d7-9fe7-8638b6d02905",
+          "label": "通常",
+          "description": "Loading..."
+        }
+      ]
+    },
+    {
+      "id": "avtr_22b7690d-6960-4645-aafa-50fce5659c25",
+      "name": "さなしろ -Sanashiro-",
+      "author": "てぐらるしょっぷ",
+      "description": "v1.00",
+      "boothId": "7647719",
+      "variants": [
+        {
+          "id": "avtr_22b7690d-6960-4645-aafa-50fce5659c25",
+          "label": "通常",
+          "description": "v1.00"
+        }
+      ]
+    },
+    {
+      "id": "avtr_13541b8c-fe1d-4505-9d38-1a52dc778373",
+      "name": "にゃもあ -Nyamoa-",
+      "author": "てぐらるしょっぷ",
+      "description": "にゃもあ v1.01",
+      "boothId": "7176666",
+      "variants": [
+        {
+          "id": "avtr_13541b8c-fe1d-4505-9d38-1a52dc778373",
+          "label": "通常",
+          "description": "にゃもあ v1.01"
+        }
+      ]
+    },
+    {
+      "id": "avtr_f97ff73f-4b58-4582-8e3b-90f2161008c5",
+      "name": "ハティット -Hatitt-",
+      "author": "てぐらるしょっぷ",
+      "description": "ハティットsample by てぐらる - an avatar on VRChat",
+      "boothId": "6504608",
+      "variants": [
+        {
+          "id": "avtr_f97ff73f-4b58-4582-8e3b-90f2161008c5",
+          "label": "通常",
+          "description": "ハティットsample by てぐらる - an avatar on VRChat"
+        }
+      ]
+    },
+    {
+      "id": "avtr_0ace5e92-362e-4b0b-9d6d-08260dabdb0c",
+      "name": "つみれ -tsumire-",
+      "author": "てぐらるしょっぷ",
+      "description": "つみれv1.22",
+      "boothId": "6027135",
+      "variants": [
+        {
+          "id": "avtr_0ace5e92-362e-4b0b-9d6d-08260dabdb0c",
+          "label": "通常",
+          "description": "つみれv1.22"
+        }
+      ]
+    },
+    {
+      "id": "avtr_fbcadff4-5918-4575-b049-dfb10bb83722",
+      "name": "ココちゃんとポポさん",
+      "author": "りみてっどからーず",
+      "description": "Coco and Popo",
+      "boothId": "6857753",
+      "variants": [
+        {
+          "id": "avtr_fbcadff4-5918-4575-b049-dfb10bb83722",
+          "label": "通常",
+          "description": "Coco and Popo"
+        }
+      ]
+    },
+    {
+      "id": "avtr_542ebea6-4d6d-4fbc-880d-b9b83b390e97",
+      "name": "ベルとアル",
+      "author": "りみてっどからーず",
+      "description": "Bel_and_Al_Pre",
+      "boothId": "7876792",
+      "variants": [
+        {
+          "id": "avtr_542ebea6-4d6d-4fbc-880d-b9b83b390e97",
+          "label": "通常",
+          "description": "Bel_and_Al_Pre"
+        },
+        {
+          "id": "avtr_6f0e40a9-7883-4fc1-87a1-c6a0185ef2a0",
+          "label": "Albino",
+          "description": "Bel_and_Al_Pre"
+        }
+      ]
+    },
+    {
+      "id": "avtr_2f0d4453-53d9-4ac9-b424-65b9a2f15bdf",
+      "name": "まろんちゃんとマルマル",
+      "author": "りみてっどからーず",
+      "description": "MandM_Pre",
+      "boothId": "8592006",
+      "variants": [
+        {
+          "id": "avtr_2f0d4453-53d9-4ac9-b424-65b9a2f15bdf",
+          "label": "通常",
+          "description": "MandM_Pre"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "ラルフ - Ralph -",
+      "author": "ReBorn Lab",
+      "description": "試着ワールド「クリエイターズカフェ」で試着できます",
+      "boothId": "4951411",
+      "worldId": "wrld_5c55f835-1409-45ca-ac60-67d9f662be67",
+      "worldName": "クリエイターズカフェ",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「クリエイターズカフェ」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "avtr_a1c3d4c4-29f8-4bfb-9c87-f14787f2dc7d",
+      "name": "まほ / MAHO",
+      "author": "KIRA★RABI",
+      "description": "Maho_Sample",
+      "boothId": "7532370",
+      "variants": [
+        {
+          "id": "avtr_a1c3d4c4-29f8-4bfb-9c87-f14787f2dc7d",
+          "label": "通常",
+          "description": "Maho_Sample"
+        }
+      ]
+    },
+    {
+      "id": "avtr_a90c44ff-4635-4196-989b-4b906f34d949",
+      "name": "セルモラ Selmora",
+      "author": "ABYSSAL MANOR",
+      "description": "BOOTHショップ『ABYSSAL MANOR』で販売中の「セルモラ」サンプルです。サンプルもVer2.0にアップデートしました ＃Selmora3D",
+      "boothId": "6546539",
+      "variants": [
+        {
+          "id": "avtr_a90c44ff-4635-4196-989b-4b906f34d949",
+          "label": "通常",
+          "description": "BOOTHショップ『ABYSSAL MANOR』で販売中の「セルモラ」サンプルです。サンプルもVer2.0にアップデートしました ＃Selmora3D"
+        }
+      ]
+    },
+    {
+      "id": "avtr_ac002a93-7986-4d26-8e42-2400469006df",
+      "name": "とらのこ「ちとちゃん」",
+      "author": "かぷちやのぶーす",
+      "description": "試着用ちとちゃん",
+      "boothId": "4189354",
+      "variants": [
+        {
+          "id": "avtr_ac002a93-7986-4d26-8e42-2400469006df",
+          "label": "通常",
+          "description": "試着用ちとちゃん"
+        }
+      ]
+    },
+    {
+      "id": "avtr_b7b98612-e751-469e-8447-4a39efcb8237",
+      "name": "うしのこうーちゃん",
+      "author": "かぷちやのぶーす",
+      "description": "うしのこうーちゃん",
+      "boothId": "2971641",
+      "variants": [
+        {
+          "id": "avtr_b7b98612-e751-469e-8447-4a39efcb8237",
+          "label": "通常",
+          "description": "うしのこうーちゃん"
+        }
+      ]
+    },
+    {
+      "id": "avtr_1d80abb5-750a-4b01-b3a1-1660ffe35c9a",
+      "name": "ねのひちゃん",
+      "author": "かぷちやのぶーす",
+      "description": "ねのひちゃん（試着用）",
+      "boothId": "2441821",
+      "variants": [
+        {
+          "id": "avtr_1d80abb5-750a-4b01-b3a1-1660ffe35c9a",
+          "label": "通常",
+          "description": "ねのひちゃん（試着用）"
+        }
+      ]
+    },
+    {
+      "id": "avtr_31ecbf94-8a96-4b23-9bbe-35561ff597f1",
+      "name": "るるこ -RuRuKo-",
+      "author": "ayashiisoshiki",
+      "description": "RuRuKo_Sample",
+      "boothId": "5652176",
+      "variants": [
+        {
+          "id": "avtr_31ecbf94-8a96-4b23-9bbe-35561ff597f1",
+          "label": "通常",
+          "description": "RuRuKo_Sample"
+        }
+      ]
+    },
+    {
+      "id": "avtr_3b3b7924-a2b9-4f69-9057-b53dddda9889",
+      "name": "きまな -ChiMaNa-",
+      "author": "ayashiisoshiki",
+      "description": "ChiMaNa_Sample",
+      "boothId": "5947670",
+      "variants": [
+        {
+          "id": "avtr_3b3b7924-a2b9-4f69-9057-b53dddda9889",
+          "label": "通常",
+          "description": "ChiMaNa_Sample"
+        }
+      ]
+    },
+    {
+      "id": "avtr_8d832b79-41c7-4dfb-931b-407e9bb98e52",
+      "name": "ひゆね -HiYuNe-",
+      "author": "ayashiisoshiki",
+      "description": "HiYuNe_Sample",
+      "boothId": "6445955",
+      "variants": [
+        {
+          "id": "avtr_8d832b79-41c7-4dfb-931b-407e9bb98e52",
+          "label": "通常",
+          "description": "HiYuNe_Sample"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "ゆめみる",
+      "author": "くるるしっぽ",
+      "description": "試着ワールド「くるるしっぽアバター試着室」で試着できます",
+      "boothId": "6585077",
+      "worldId": "wrld_410e793c-c0b3-4e19-b1ff-a1a67a734bd5",
+      "worldName": "くるるしっぽアバター試着室",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「くるるしっぽアバター試着室」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "ひかるん - Hikarun -",
+      "author": "くるるしっぽ",
+      "description": "試着ワールド「くるるしっぽアバター試着室」で試着できます",
+      "boothId": "7827639",
+      "worldId": "wrld_410e793c-c0b3-4e19-b1ff-a1a67a734bd5",
+      "worldName": "くるるしっぽアバター試着室",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「くるるしっぽアバター試着室」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "リュミィ",
+      "author": "くるるしっぽ",
+      "description": "試着ワールド「くるるしっぽアバター試着室」で試着できます",
+      "boothId": "8393733",
+      "worldId": "wrld_410e793c-c0b3-4e19-b1ff-a1a67a734bd5",
+      "worldName": "くるるしっぽアバター試着室",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「くるるしっぽアバター試着室」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "avtr_a89f9ef7-8f47-4bee-91b7-6e67346fc43d",
+      "name": "ねずみのくるみ",
+      "author": "ニャドラのおみせ",
+      "description": "https˸//nyadora.booth.pm/items/5630614",
+      "boothId": "5630614",
+      "variants": [
+        {
+          "id": "avtr_a89f9ef7-8f47-4bee-91b7-6e67346fc43d",
+          "label": "通常",
+          "description": "https˸//nyadora.booth.pm/items/5630614"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "こもも-KOMOMO-",
+      "author": "りすきーしょっぷ",
+      "description": "試着ワールド「りすきーしょっぷアバターサンプルワールド RS Avatar SAMPLE world」で試着できます",
+      "boothId": "9241760",
+      "worldId": "wrld_ce9fd8fa-31d2-404e-a112-2c4a8f1b1892",
+      "worldName": "りすきーしょっぷアバターサンプルワールド RS Avatar SAMPLE world",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「りすきーしょっぷアバターサンプルワールド RS Avatar SAMPLE world」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "リリ",
+      "author": "すてぃあのおみせ",
+      "description": "試着ワールド「すてぃあアバター展示場」で試着できます",
+      "boothId": "9262310",
+      "worldId": "wrld_75faa0a2-25af-45ec-a274-07989e4f7051",
+      "worldName": "すてぃあアバター展示場",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「すてぃあアバター展示場」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "LeotaRiota -レオタリオタ",
+      "author": "Pochi by KT",
+      "description": "試着ワールド「PochiWorld」で試着できます",
+      "boothId": "6626966",
+      "worldId": "wrld_c4029274-90b1-4d35-a1ea-e2ea9ae5d5b4",
+      "worldName": "PochiWorld",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「PochiWorld」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "とらお -Torao-",
+      "author": "寺井カントリー|Terai Country",
+      "description": "試着ワールド「Terai's Avatar World」で試着できます",
+      "boothId": "7767291",
+      "worldId": "wrld_6c5c0722-6c2d-4ce4-8a4c-1fa170f3c04d",
+      "worldName": "Terai's Avatar World",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「Terai's Avatar World」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "チロア -Chiroar-",
+      "author": "寺井カントリー|Terai Country",
+      "description": "試着ワールド「Terai's Avatar World」で試着できます",
+      "boothId": "8337778",
+      "worldId": "wrld_6c5c0722-6c2d-4ce4-8a4c-1fa170f3c04d",
+      "worldName": "Terai's Avatar World",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「Terai's Avatar World」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "てんちる -Tenchill-",
+      "author": "寺井カントリー|Terai Country",
+      "description": "試着ワールド「Terai's Avatar World」で試着できます",
+      "boothId": "7980331",
+      "worldId": "wrld_6c5c0722-6c2d-4ce4-8a4c-1fa170f3c04d",
+      "worldName": "Terai's Avatar World",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「Terai's Avatar World」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "なのでび -Nanodevi-",
+      "author": "寺井カントリー|Terai Country",
+      "description": "試着ワールド「Terai's Avatar World」で試着できます",
+      "boothId": "7334826",
+      "worldId": "wrld_6c5c0722-6c2d-4ce4-8a4c-1fa170f3c04d",
+      "worldName": "Terai's Avatar World",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「Terai's Avatar World」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "avtr_5328eaeb-dc9e-425d-9d3f-0575de274f2d",
+      "name": "テンリ",
+      "author": "はいぱーつよつよ",
+      "description": "１２/２１リリース予定！狼堕赤ずきんモチーフのアバターです！",
+      "boothId": "9214533",
+      "variants": [
+        {
+          "id": "avtr_5328eaeb-dc9e-425d-9d3f-0575de274f2d",
+          "label": "通常",
+          "description": "１２/２１リリース予定！狼堕赤ずきんモチーフのアバターです！"
+        }
+      ]
+    },
+    {
+      "id": "avtr_e3ac1ecb-24eb-4ba2-8ce5-9f8f63611d9c",
+      "name": "コードたん -Codetan-",
+      "author": "yappari",
+      "description": "Codetan_Sample",
+      "boothId": "7654788",
+      "variants": [
+        {
+          "id": "avtr_e3ac1ecb-24eb-4ba2-8ce5-9f8f63611d9c",
+          "label": "通常",
+          "description": "Codetan_Sample"
+        }
+      ]
+    },
+    {
+      "id": "avtr_fc0aaa47-c42e-4c96-a537-b45f44d4aa43",
+      "name": "エコー -Echo-",
+      "author": "yappari",
+      "description": "Echo_Sample",
+      "boothId": "8294870",
+      "variants": [
+        {
+          "id": "avtr_fc0aaa47-c42e-4c96-a537-b45f44d4aa43",
+          "label": "通常",
+          "description": "Echo_Sample"
+        }
+      ]
+    },
+    {
+      "id": "avtr_6b67cd9b-4b9f-4c6f-99c6-bfdb000e155a",
+      "name": "チロ -Chilo-",
+      "author": "yappari",
+      "description": "Chilo_Sample",
+      "boothId": "9069416",
+      "variants": [
+        {
+          "id": "avtr_6b67cd9b-4b9f-4c6f-99c6-bfdb000e155a",
+          "label": "通常",
+          "description": "Chilo_Sample"
+        }
+      ]
+    },
+    {
+      "id": "avtr_5c78a524-4605-4e18-bbfa-1fb489db548c",
+      "name": "カロル -Karoru-",
+      "author": "がるるうさぎ",
+      "description": "カロル-karoru- Sample Avatar",
+      "boothId": "8358840",
+      "worldId": "wrld_da725c81-1947-498d-8694-b44157d98b51",
+      "worldName": "「カロル -Karoru-」試着ワールド",
+      "variants": [
+        {
+          "id": "avtr_5c78a524-4605-4e18-bbfa-1fb489db548c",
+          "label": "通常",
+          "description": "カロル-karoru- Sample Avatar"
+        }
+      ]
+    },
+    {
+      "id": "avtr_31dd3cba-9d33-44e7-8d32-5d7972bd38c6",
+      "name": "ちこぴよ Chikopiyo",
+      "author": "きどわっと電子",
+      "description": "This is a try-on version of the ＂Chikopiyo＂ avatar․ If you like it‚ the full version is available on BOOTH․ Created by Kid kW․",
+      "boothId": "7673903",
+      "variants": [
+        {
+          "id": "avtr_31dd3cba-9d33-44e7-8d32-5d7972bd38c6",
+          "label": "orange",
+          "description": "This is a try-on version of the ＂Chikopiyo＂ avatar․ If you like it‚ the full version is available on BOOTH․ Created by Kid kW․"
+        },
+        {
+          "id": "avtr_b30705de-5e39-4382-940f-33871831c0a7",
+          "label": "berry",
+          "description": "This is a try-on version of the ＂Chikopiyo＂ avatar․ If you like it‚ the full version is available on BOOTH․ Created by Kid kW․"
+        },
+        {
+          "id": "avtr_749f4ae7-7d85-428e-8c29-bdce570a437c",
+          "label": "lime",
+          "description": "This is a try-on version of the ＂Chikopiyo＂ avatar․ If you like it‚ the full version is available on BOOTH․ Created by Kid kW․"
+        }
+      ]
+    },
+    {
+      "id": "avtr_5ce56fc1-7819-49e8-b8c2-825cc5528262",
+      "name": "イーシャン",
+      "author": "段ボールでできた店",
+      "description": "オリジナル3Dモデル「イーシャン」のサンプルアバターです。BOOTHリンク［ https˸⁄⁄matsuda351․booth․pm⁄items⁄7648079 ］",
+      "boothId": "7648079",
+      "variants": [
+        {
+          "id": "avtr_5ce56fc1-7819-49e8-b8c2-825cc5528262",
+          "label": "通常",
+          "description": "オリジナル3Dモデル「イーシャン」のサンプルアバターです。BOOTHリンク［ https˸⁄⁄matsuda351․booth․pm⁄items⁄7648079 ］"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "aoico",
+      "author": "もち山金魚",
+      "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます",
+      "boothId": "2299745",
+      "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
+      "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "すずはな Suzuhana",
+      "author": "もち山金魚",
+      "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます",
+      "boothId": "2408707",
+      "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
+      "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "みなほし Minahoshi",
+      "author": "もち山金魚",
+      "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます",
+      "boothId": "2693309",
+      "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
+      "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "こぐまのルウ -Rue-",
+      "author": "もち山金魚",
+      "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます",
+      "boothId": "3117795",
+      "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
+      "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "うささき Usasaki",
+      "author": "もち山金魚",
+      "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます",
+      "boothId": "3550881",
+      "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
+      "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "まめひなた Mamehinata",
+      "author": "もち山金魚",
+      "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます",
+      "boothId": "4340548",
+      "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
+      "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "キプフェル Kipfel",
+      "author": "もち山金魚",
+      "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます",
+      "boothId": "5813187",
+      "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
+      "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "avtr_585bad7d-857b-4dec-b24c-fb01555fa0e8",
+      "name": "ハニチュ HoneyChu",
+      "author": "1058mart",
+      "description": "［WIP Sample］期間限定公開中 2027年1月1日発売予定「ハニチュ」のサンプルです。制作中のため一部仕様は完成時に変更となる場合があります。",
+      "boothId": "9359131",
+      "variants": [
+        {
+          "id": "avtr_585bad7d-857b-4dec-b24c-fb01555fa0e8",
+          "label": "通常",
+          "description": "［WIP Sample］期間限定公開中 2027年1月1日発売予定「ハニチュ」のサンプルです。制作中のため一部仕様は完成時に変更となる場合があります。"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "ぐるぐるツノのサーティーン",
+      "author": "缶詰茶房 物販コーナー",
+      "description": "試着ワールド「本物！缶詰茶房公式・簡易アバター試着室」で試着できます",
+      "boothId": "8405335",
+      "worldId": "wrld_c82768fc-8448-465e-b69a-9b681729898f",
+      "worldName": "本物！缶詰茶房公式・簡易アバター試着室",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「本物！缶詰茶房公式・簡易アバター試着室」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "avtr_3967ef45-dda4-4204-b659-f8c2fb6f62d9",
+      "name": "ぴかすす",
+      "author": "rls-house",
+      "description": "ルルズハウス ぴかすす r'l's house pikasus https˸⁄⁄rls-house․booth․pm⁄items⁄8362427",
+      "boothId": "8362427",
+      "worldId": "wrld_cd82f865-7e02-4d60-b6b3-d9ba69f59b79",
+      "worldName": "筆禍アバターワールド！",
+      "variants": [
+        {
+          "id": "avtr_3967ef45-dda4-4204-b659-f8c2fb6f62d9",
+          "label": "通常",
+          "description": "ルルズハウス ぴかすす r'l's house pikasus https˸⁄⁄rls-house․booth․pm⁄items⁄8362427"
+        }
+      ]
+    },
+    {
+      "id": "avtr_836cfb6b-898b-410a-b802-bcae35b49355",
+      "name": "エピボポ -EPBOPO-",
+      "author": "かなﾘぁさんち",
+      "description": "3月1日12時～リリース開始",
+      "boothId": "7872581",
+      "variants": [
+        {
+          "id": "avtr_836cfb6b-898b-410a-b802-bcae35b49355",
+          "label": "通常",
+          "description": "3月1日12時～リリース開始"
+        }
+      ]
+    },
+    {
+      "id": "avtr_e3e80058-eebe-45e7-aa85-77a40f13dcb4",
+      "name": "ノラミアリィ NoraMiaree",
+      "author": "#のらなべや",
+      "description": "まめふれんず2期「ノラミアリィ」のサンプルアバターです。 ＃のらなべや にて販売中！",
+      "boothId": "7657739",
+      "variants": [
+        {
+          "id": "avtr_e3e80058-eebe-45e7-aa85-77a40f13dcb4",
+          "label": "通常",
+          "description": "まめふれんず2期「ノラミアリィ」のサンプルアバターです。 ＃のらなべや にて販売中！"
+        }
+      ]
+    },
+    {
+      "id": "avtr_2e582246-85e6-493e-a079-6d88cb2c1824",
+      "name": "ししゅか siska",
+      "author": "なんか作ろうよ",
+      "description": "Siska_Sample",
+      "boothId": "7543853",
+      "variants": [
+        {
+          "id": "avtr_2e582246-85e6-493e-a079-6d88cb2c1824",
+          "label": "通常",
+          "description": "Siska_Sample"
+        }
+      ]
+    },
+    {
+      "id": "avtr_d887789c-0abc-4854-a851-00101738a780",
+      "name": "LilLeo-リルレオ-",
+      "author": "トノダショップ",
+      "description": "LilLeo_SAMPLE",
+      "boothId": "7374627",
+      "variants": [
+        {
+          "id": "avtr_d887789c-0abc-4854-a851-00101738a780",
+          "label": "通常",
+          "description": "LilLeo_SAMPLE"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "オルトア/ortwa",
+      "author": "アマノソラ",
+      "description": "試着ワールド「Amanosora Avatar World」で試着できます",
+      "boothId": "5702588",
+      "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
+      "worldName": "Amanosora Avatar World",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「Amanosora Avatar World」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "イオ・ドラゴニュート IO Dragonewt",
+      "author": "rls-house",
+      "description": "試着ワールド「イオ・ドラゴニュート試着会」で試着できます",
+      "boothId": "6641745",
+      "worldId": "wrld_1395cba3-f78e-47dc-9436-bafaa9c5f2d8",
+      "worldName": "イオ・ドラゴニュート試着会",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「イオ・ドラゴニュート試着会」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "avtr_a24d6213-085d-45f3-97ed-e6e0e394ef8e",
+      "name": "ノラフィリカ NoraFirika",
+      "author": "#のらなべや",
+      "description": "NoraFirika Sample v1․1․0",
+      "boothId": "6358495",
+      "variants": [
+        {
+          "id": "avtr_a24d6213-085d-45f3-97ed-e6e0e394ef8e",
+          "label": "通常",
+          "description": "NoraFirika Sample v1․1․0"
+        }
+      ]
+    },
+    {
+      "id": "avtr_c02e6131-9cd8-4105-8c26-1c4b3512af14",
+      "name": "イルネル Yilnel",
+      "author": "塩トローチ",
+      "description": "Last updated 2025⁄10⁄07․ This avatar is a sample․ Avatars for the full version can be purchased here （https˸⁄⁄messier․booth․pm⁄）․ To save weight‚ this avatar uses AAO․",
+      "boothId": "6289095",
+      "variants": [
+        {
+          "id": "avtr_c02e6131-9cd8-4105-8c26-1c4b3512af14",
+          "label": "通常",
+          "description": "Last updated 2025⁄10⁄07․ This avatar is a sample․ Avatars for the full version can be purchased here （https˸⁄⁄messier․booth․pm⁄）․ To save weight‚ this avatar uses AAO․"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "イサナイ・ヌク [Isanai Nuku]",
+      "author": "afro-da-afro`s shop",
+      "description": "試着ワールド「イサナイ・ヌク［Isanai_Nuku］試着会場」で試着できます",
+      "boothId": "6044846",
+      "worldId": "wrld_00380e27-0a76-4634-8846-41ca50be22b5",
+      "worldName": "イサナイ・ヌク［Isanai_Nuku］試着会場",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「イサナイ・ヌク［Isanai_Nuku］試着会場」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "ウルタラ UltharA",
+      "author": "rls-house",
+      "description": "試着ワールド「Vket2024S Bewitched Forest Noctorl - DREAM」で試着できます",
+      "boothId": "5955835",
+      "worldId": "wrld_117c6fd4-3ac5-4a44-8220-600d47403105",
+      "worldName": "Vket2024S Bewitched Forest Noctorl - DREAM",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「Vket2024S Bewitched Forest Noctorl - DREAM」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "avtr_8f6d39a1-693b-47c9-9c32-a5bfee7be505",
+      "name": "みつまめ Mitsumame",
+      "author": "1058mart",
+      "description": "アバター「みつまめMitsumame」のサンプルです。BOOTH（1058mart） https˸⁄⁄inugoyamart․booth․pm",
+      "boothId": "5748454",
+      "worldId": "wrld_047bfb9d-2d71-4eec-ba64-7ef89adda0e0",
+      "worldName": "1058mart World2026",
+      "variants": [
+        {
+          "id": "avtr_8f6d39a1-693b-47c9-9c32-a5bfee7be505",
+          "label": "通常",
+          "description": "アバター「みつまめMitsumame」のサンプルです。BOOTH（1058mart） https˸⁄⁄inugoyamart․booth․pm"
+        }
+      ]
+    },
+    {
+      "id": "avtr_8acb5603-bdee-4165-8e36-3f715eca6941",
+      "name": "ウズルハ -Uzuruha-",
+      "author": "かなﾘぁさんち",
+      "description": "https˸⁄⁄kanalia․booth․pm⁄items⁄5673586",
+      "boothId": "5673586",
+      "variants": [
+        {
+          "id": "avtr_8acb5603-bdee-4165-8e36-3f715eca6941",
+          "label": "通常",
+          "description": "https˸⁄⁄kanalia․booth․pm⁄items⁄5673586"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "クロンカ/clonka",
+      "author": "アマノソラ",
+      "description": "試着ワールド「Amanosora Avatar World」で試着できます",
+      "boothId": "4256853",
+      "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
+      "worldName": "Amanosora Avatar World",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「Amanosora Avatar World」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "ネヴィアタン/neviathan",
+      "author": "アマノソラ",
+      "description": "試着ワールド「Amanosora Avatar World」で試着できます",
+      "boothId": "6067461",
+      "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
+      "worldName": "Amanosora Avatar World",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「Amanosora Avatar World」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "ラグシエル/ragussiel",
+      "author": "アマノソラ",
+      "description": "試着ワールド「Amanosora Avatar World」で試着できます",
+      "boothId": "4472191",
+      "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
+      "worldName": "Amanosora Avatar World",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「Amanosora Avatar World」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "ベリウル/beriul",
+      "author": "アマノソラ",
+      "description": "試着ワールド「Amanosora Avatar World」で試着できます",
+      "boothId": "4321056",
+      "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
+      "worldName": "Amanosora Avatar World",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「Amanosora Avatar World」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "アウリア/aulia",
+      "author": "アマノソラ",
+      "description": "試着ワールド「Amanosora Avatar World」で試着できます",
+      "boothId": "4183223",
+      "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
+      "worldName": "Amanosora Avatar World",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「Amanosora Avatar World」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "アズキ",
+      "author": "えも研",
+      "description": "試着ワールド「えもラボ（仮） クララとコロネの試着室」で試着できます",
+      "boothId": "6654988",
+      "worldId": "wrld_1399bfbd-fd58-43a1-870e-1697d6405bac",
+      "worldName": "えもラボ（仮） クララとコロネの試着室",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「えもラボ（仮） クララとコロネの試着室」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "コロネ",
+      "author": "えも研",
+      "description": "試着ワールド「えもラボ（仮） クララとコロネの試着室」で試着できます",
+      "boothId": "5776079",
+      "worldId": "wrld_1399bfbd-fd58-43a1-870e-1697d6405bac",
+      "worldName": "えもラボ（仮） クララとコロネの試着室",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「えもラボ（仮） クララとコロネの試着室」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "クララ",
+      "author": "えも研",
+      "description": "試着ワールド「えもラボ（仮） クララとコロネの試着室」で試着できます",
+      "boothId": "5484178",
+      "worldId": "wrld_1399bfbd-fd58-43a1-870e-1697d6405bac",
+      "worldName": "えもラボ（仮） クララとコロネの試着室",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「えもラボ（仮） クララとコロネの試着室」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "みみのこ",
+      "author": "Sahket(さふけっと)",
+      "description": "試着ワールド「さふけっとアバター試着室⁄Sahket Sample Avatar Room」で試着できます",
+      "boothId": "6199796",
+      "worldId": "wrld_068ce434-aba3-4fac-9529-10512c2326a1",
+      "worldName": "さふけっとアバター試着室⁄Sahket Sample Avatar Room",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「さふけっとアバター試着室⁄Sahket Sample Avatar Room」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "avtr_990b1097-a837-4e25-85b3-3ba1f1865602",
+      "name": "ネメシス -Nemesis-",
+      "author": "こまいぬ通り",
+      "description": "ネメシス試着版",
+      "boothId": "5986971",
+      "worldId": "wrld_113e409b-5454-493c-b75a-a9bad8820078",
+      "worldName": "「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -",
+      "variants": [
+        {
+          "id": "avtr_990b1097-a837-4e25-85b3-3ba1f1865602",
+          "label": "通常",
+          "description": "ネメシス試着版"
+        }
+      ]
+    },
+    {
+      "id": "avtr_48236a5d-1eec-4504-a46e-83d1e3f0346c",
+      "name": "エルシオン -ELusion-",
+      "author": "こまいぬ通り",
+      "description": "Loading․․․",
+      "boothId": "6663666",
+      "worldId": "wrld_113e409b-5454-493c-b75a-a9bad8820078",
+      "worldName": "「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -",
+      "variants": [
+        {
+          "id": "avtr_48236a5d-1eec-4504-a46e-83d1e3f0346c",
+          "label": "通常",
+          "description": "Loading․․․"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "きなこ -Kinako-",
+      "author": "こまいぬ通り",
+      "description": "試着ワールド「「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -」で試着できます",
+      "boothId": "4726283",
+      "worldId": "wrld_113e409b-5454-493c-b75a-a9bad8820078",
+      "worldName": "「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "リィ -Lii-",
+      "author": "こまいぬ通り",
+      "description": "試着ワールド「「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -」で試着できます",
+      "boothId": "4020492",
+      "worldId": "wrld_113e409b-5454-493c-b75a-a9bad8820078",
+      "worldName": "「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -",
+      "variants": [
+        {
+          "id": "",
+          "label": "試着ワールド",
+          "description": "試着ワールド「「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -」で試着できます"
+        }
+      ]
+    },
+    {
+      "id": "avtr_f1898fe3-784c-4490-8d70-73f8c2a6c0e1",
+      "name": "邪教ちゃん",
+      "author": "ウガミ屋",
+      "description": "Jyakyou",
+      "boothId": "9012164",
+      "variants": [
+        {
+          "id": "avtr_f1898fe3-784c-4490-8d70-73f8c2a6c0e1",
+          "label": "通常",
+          "description": "Jyakyou"
+        }
+      ]
+    },
+    {
+      "id": "avtr_db242864-c4f6-49bc-a75b-2325d0f213b6",
+      "name": "シピルカ -Shipilka-",
+      "author": "かなﾘぁさんち",
+      "description": "https˸⁄⁄kanalia․booth․pm⁄items⁄4593994",
+      "boothId": "4593994",
+      "variants": [
+        {
+          "id": "avtr_db242864-c4f6-49bc-a75b-2325d0f213b6",
+          "label": "通常",
+          "description": "https˸⁄⁄kanalia․booth․pm⁄items⁄4593994"
+        }
+      ]
+    }
+  ]
+}
