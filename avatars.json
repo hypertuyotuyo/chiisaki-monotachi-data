@@ -2844,6 +2844,58 @@
           "description": "はむけつ制作の小さなサメの子アバター。もちふぃった〜対応。"
         }
       ]
+    },
+    {
+      "id": "avtr_410a1d6c-18d1-4a66-a02d-bbc553ac8664",
+      "name": "BasicKissMa",
+      "author": "a keiichiisozaki BOOTH store",
+      "description": "keiichiisozaki制作の「KissMa（キスマ）」シリーズの基本となるVRChat向けデフォルメアバター。",
+      "boothId": "2754160",
+      "releaseYear": 2021,
+      "releaseDate": "2021/02/16",
+      "variants": [
+        {
+          "id": "avtr_410a1d6c-18d1-4a66-a02d-bbc553ac8664",
+          "label": "通常",
+          "description": "keiichiisozaki制作の「KissMa（キスマ）」シリーズの基本となるVRChat向けデフォルメアバター。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_503b9a99-0559-405f-9bcc-0ff9040702ad",
+      "name": "FantasticKissMa",
+      "author": "a keiichiisozaki BOOTH store",
+      "description": "keiichiisozaki制作の「KissMa」シリーズ代表モデル。メガネ・ヘッドセット・鞄の着脱や豊富な表情に対応。",
+      "boothId": "5731129",
+      "releaseYear": 2024,
+      "releaseDate": "2024/05/10",
+      "variants": [
+        {
+          "id": "avtr_503b9a99-0559-405f-9bcc-0ff9040702ad",
+          "label": "通常",
+          "description": "keiichiisozaki制作の「KissMa」シリーズ代表モデル。メガネ・ヘッドセット・鞄の着脱や豊富な表情に対応。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_cd101daf-5872-4908-9c4f-40c262a54239",
+      "name": "二円 -2Yen-",
+      "author": "a keiichiisozaki BOOTH store",
+      "description": "ペットアバターとしても通常アバターとしても使えるオリジナル3Dモデル。追従・ランダムアクションやもちふぃった〜対応。",
+      "boothId": "9149961",
+      "releaseYear": 2026,
+      "releaseDate": "2026/11/14",
+      "tags": [
+        "ペット",
+        "もちふぃった〜"
+      ],
+      "variants": [
+        {
+          "id": "avtr_cd101daf-5872-4908-9c4f-40c262a54239",
+          "label": "通常",
+          "description": "ペットアバターとしても通常アバターとしても使えるオリジナル3Dモデル。追従・ランダムアクションやもちふぃった〜対応。"
+        }
+      ]
     }
   ]
 }
