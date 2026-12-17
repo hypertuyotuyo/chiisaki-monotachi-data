@@ -1,7 +1,7 @@
 {
-  "version": 6,
-  "schema": "chiisaki-monotachi-id-only-no-images",
-  "note": "Text/ID metadata only (no copyrighted images). Descriptions summarized from BOOTH pages. Thumbnails are fetched live in VRChat via VRCAvatarPedestal.SwitchAvatar(id).",
+  "version": 7,
+  "schema": "chiisaki-monotachi-id-only-with-tags",
+  "note": "Publish-checked entries only. Includes releaseDate, releaseYear, baseBody, description, and filtered tags array.",
   "avatars": [
     {
       "id": "avtr_cef3be45-f200-4537-892d-a91e9b41b2c4",
@@ -9,6 +9,11 @@
       "author": "ASGO",
       "description": "通常・Garnet・MintGreen・Pastel・SnowBlueの5カラーを展開するオリジナル3Dアバター。",
       "boothId": "9192175",
+      "releaseYear": 2026,
+      "releaseDate": "2026/11/21",
+      "tags": [
+        "もちふぃった〜"
+      ],
       "variants": [
         {
           "id": "avtr_cef3be45-f200-4537-892d-a91e9b41b2c4",
@@ -43,6 +48,16 @@
       "author": "ナストック",
       "description": "VRChat向けセットアップ済みのオリジナル3Dモデル。もちふぃった〜順変換プロファイル付属。",
       "boothId": "7647772",
+      "releaseYear": 2025,
+      "releaseDate": "2025/11/16",
+      "tags": [
+        "吸血鬼",
+        "かわいい",
+        "コウモリ",
+        "イチオシ",
+        "吸血鬼アバター",
+        "ヴァンパイアアバター"
+      ],
       "variants": [
         {
           "id": "avtr_093c98a9-6b41-4767-bee7-5fb97083f335",
@@ -57,6 +72,8 @@
       "author": "sunny puff",
       "description": "子リスの女の子のVRChat想定アバター。ボタンひとつで妹カラーにも切り替え可能。",
       "boothId": "8501525",
+      "releaseYear": 2026,
+      "releaseDate": "2026/08/11",
       "variants": [
         {
           "id": "avtr_c5dabbf4-6e90-41eb-854a-e3232fc09bc5",
@@ -76,6 +93,11 @@
       "author": "Drizveil",
       "description": "1Pカラー(青×赤)と2Pカラー(紫×黄)の2色を展開するオリジナル3Dモデル。",
       "boothId": "8351408",
+      "releaseYear": 2026,
+      "releaseDate": "2026/08/26",
+      "tags": [
+        "もちふぃった〜"
+      ],
       "variants": [
         {
           "id": "avtr_7ccbf966-5e3b-43e1-9fee-8dcca8e6b204",
@@ -95,6 +117,12 @@
       "author": "Drizveil",
       "description": "VRChatでの使用を想定した、PC版・Quest版対応のオリジナル3Dモデル。",
       "boothId": "5805166",
+      "releaseYear": 2024,
+      "releaseDate": "2024/06/20",
+      "tags": [
+        "Quest対応",
+        "もちふぃった〜"
+      ],
       "variants": [
         {
           "id": "avtr_b051960f-af88-416f-81cd-cdc7e9920dda",
@@ -109,6 +137,8 @@
       "author": "T.GardeN",
       "description": "ちゅばき制作のVRChat向けHumanoid 3Dモデル。改変や配信・ゲーム等にも幅広く利用可能。",
       "boothId": "3978365",
+      "releaseYear": 2022,
+      "releaseDate": "2022/07/04",
       "variants": [
         {
           "id": "avtr_5c4b618e-ef32-40ad-82f1-11fca60f76bf",
@@ -123,6 +153,16 @@
       "author": "CodeAldnoah",
       "description": "VTuber・懶貓子(Rumi)の公式子どもバージョン3Dモデル。VRChat・Humanoid対応。",
       "boothId": "4272738",
+      "releaseYear": 2022,
+      "releaseDate": "2022/11/06",
+      "tags": [
+        "ルミ",
+        "VRM対応",
+        "lazy cat",
+        "lanmewko",
+        "Vket2022 Winter",
+        "CodeAldonoah"
+      ],
       "variants": [
         {
           "id": "avtr_48f6c1bf-3194-45f1-8646-78924bf57291",
@@ -137,6 +177,17 @@
       "author": "おばけのロロ",
       "description": "活発でおっちょこちょいなりんごのうさぎさん。VRChat想定のオリジナル3Dモデル。",
       "boothId": "8132188",
+      "releaseYear": 2026,
+      "releaseDate": "2026/03/28",
+      "tags": [
+        "人外",
+        "うさぎ",
+        "デフォルメ",
+        "りんご",
+        "無性別",
+        "Quest対応",
+        "丸顔人外"
+      ],
       "variants": [
         {
           "id": "avtr_d9a3732f-4fb4-4d1a-af1c-7bd6a2fdd46a",
@@ -151,6 +202,32 @@
       "author": "なりきり本舗",
       "description": "小さな体に邪竜の力を秘めた世界征服を目指すつよつよ邪竜ちゃん。700種以上の表情シェイプ収録。",
       "boothId": "8727844",
+      "releaseYear": 2026,
+      "releaseDate": "2026/08/18",
+      "tags": [
+        "ドラゴン",
+        "王冠",
+        "デフォルメ",
+        "ちびキャラ",
+        "角",
+        "もふもふ",
+        "SD",
+        "エフェクト",
+        "炎",
+        "しっぽ",
+        "ファー",
+        "コート",
+        "包帯",
+        "肉球",
+        "SDキャラ",
+        "オーラ",
+        "ギミック",
+        "Quest対応",
+        "ケモハンド",
+        "邪竜",
+        "メルヴィ",
+        "Melvii"
+      ],
       "variants": [
         {
           "id": "avtr_88610082-0e01-434f-bdb8-a2929cb2af6c",
@@ -165,6 +242,42 @@
       "author": "NekoNoNaguriai",
       "description": "サバ猫モチーフで、スカジャンと大きな三つ編みがトレードマークの女の子アバター。",
       "boothId": "7737255",
+      "releaseYear": 2026,
+      "releaseDate": "2026/01/15",
+      "tags": [
+        "かわいい",
+        "リボン",
+        "アクセサリー",
+        "ギャル",
+        "全身",
+        "三つ編み",
+        "コスプレ",
+        "魚",
+        "猫",
+        "セット",
+        "iPhone",
+        "カジュアル",
+        "サブカル",
+        "衣装",
+        "ダンス",
+        "おさげ",
+        "スニーカー",
+        "ルーズソックス",
+        "バリエーション",
+        "iOS",
+        "スカジャン",
+        "フルトラッキング対応",
+        "Quest対応",
+        "地雷系",
+        "地雷系女子",
+        "横須賀ジャンパー",
+        "pico 4 pro",
+        "ハイテクスニーカー",
+        "iOS対応",
+        "Mobile対応",
+        "さば猫",
+        "Sabami"
+      ],
       "variants": [
         {
           "id": "avtr_76197718-2bc6-479a-bfe4-3bc0ba75745d",
@@ -179,6 +292,25 @@
       "author": "NekoNoNaguriai",
       "description": "マグマ×狼がモチーフのオリジナル3Dモデル。",
       "boothId": "8420887",
+      "releaseYear": 2026,
+      "releaseDate": "2026/05/28",
+      "tags": [
+        "ケモミミ",
+        "特撮",
+        "サイバー",
+        "ケモ",
+        "かっこいい",
+        "赤",
+        "狼",
+        "炎",
+        "パンク",
+        "ボーイッシュ",
+        "ツートンカラー",
+        "メカクレ",
+        "片目隠れ",
+        "マグマ",
+        "中性"
+      ],
       "variants": [
         {
           "id": "avtr_40a7752e-3988-43b8-b765-dd69fa9b09da",
@@ -193,6 +325,13 @@
       "author": "ねのくに",
       "description": "時のうさぎの女の子。VRChat想定・素体＆PhysBone対応のオリジナル3Dモデル。",
       "boothId": "8495318",
+      "releaseYear": 2026,
+      "releaseDate": "2026/06/11",
+      "tags": [
+        "女の子",
+        "少女アバター",
+        "デフォルメアバター"
+      ],
       "variants": [
         {
           "id": "avtr_2c93da57-3455-4d2b-a209-459cafd00c1c",
@@ -207,6 +346,8 @@
       "author": "PEPAKO SHOP",
       "description": "傘を持ったシンプルな子。VRChat(PC・Mobile版)対応のオリジナル3Dモデル。",
       "boothId": "8333791",
+      "releaseYear": 2026,
+      "releaseDate": "2026/05/08",
       "variants": [
         {
           "id": "avtr_01669a10-07e1-49f6-9ad3-1fac17a330a5",
@@ -221,6 +362,8 @@
       "author": "PEPAKO SHOP",
       "description": "耳の大きな狐のキャラクター。VRChat想定のオリジナル3Dモデル。",
       "boothId": "7661273",
+      "releaseYear": 2025,
+      "releaseDate": "2025/11/28",
       "variants": [
         {
           "id": "avtr_01669a10-07e1-49f6-9ad3-1fac17a330a5",
@@ -235,6 +378,14 @@
       "author": "SALON.",
       "description": "シベリアンハスキー×紅茶モチーフのもちもちな仔犬。ふんわりやさしい雰囲気のアバター。",
       "boothId": "8493617",
+      "releaseYear": 2026,
+      "releaseDate": "2026/06/11",
+      "tags": [
+        "犬",
+        "紅茶",
+        "シベリアンハスキー",
+        "ハスキー"
+      ],
       "variants": [
         {
           "id": "avtr_8ce3fb4e-c69a-4344-807c-bd8ab5be351c",
@@ -264,6 +415,87 @@
       "author": "TUMEKIRIYA（つめきり屋）",
       "description": "いたずら大好きでちょっと生意気、ワタアメみたいな大きな尻尾を揺らす悪ガキ系アバター。",
       "boothId": "8586788",
+      "releaseYear": 2026,
+      "releaseDate": "2026/07/10",
+      "tags": [
+        "少女",
+        "女の子",
+        "BOOTH",
+        "かわいい",
+        "ペット",
+        "アクセサリー",
+        "獣耳",
+        "ケモノ",
+        "王冠",
+        "ケモミミ",
+        "しっぽ",
+        "デフォルメ",
+        "白髪",
+        "小物",
+        "椅子",
+        "狐",
+        "看板",
+        "アイテム",
+        "もふもふ",
+        "ふわふわ",
+        "ロリポップ",
+        "クッション",
+        "TV",
+        "飴",
+        "アニメーション",
+        "ハンマー",
+        "ポーズ集",
+        "元気",
+        "ゆるかわ",
+        "フェネック",
+        "もちもち",
+        "クレヨン",
+        "表情",
+        "生意気",
+        "八重歯",
+        "綿あめ",
+        "悪ガキ",
+        "ギミック",
+        "小柄",
+        "ピコピコハンマー",
+        "キックボード",
+        "狐っ子",
+        "あざとい",
+        "エモート",
+        "元気っ子",
+        "ちびっこ",
+        "Expression Menu",
+        "ブラウン管",
+        "表情豊か",
+        "Locomotion",
+        "🦊",
+        "VRChat対応",
+        "ロコモーション",
+        "3点トラッキング",
+        "無料アイテム",
+        "ギミック付き",
+        "ワタアメ",
+        "お調子者",
+        "デスクトップ対応",
+        "白まつげ",
+        "早期購入特典",
+        "ExpressionMenu",
+        "いたずらっ子",
+        "Vket2026",
+        "TUMEKIRI",
+        "大妖精フォレスト",
+        "キツネっ子",
+        "大きなしっぽ",
+        "可愛いロリ",
+        "デスクトップフレンドリー",
+        "3点対応",
+        "もふね",
+        "相棒キャラ",
+        "モフネ",
+        "わたね",
+        "ForeverFree",
+        "Forever Free"
+      ],
       "variants": [
         {
           "id": "avtr_6a8138d7-72b7-4027-beee-737d2204a29b",
@@ -278,6 +510,17 @@
       "author": "なっふな堂",
       "description": "香坂もち制作のVRChat向けオリジナル3Dモデル。もちふぃった〜順方向プロファイル付き。",
       "boothId": "8352244",
+      "releaseYear": 2026,
+      "releaseDate": "2026/06/01",
+      "tags": [
+        "ぬいぐるみ",
+        "うさぎ",
+        "うさ耳",
+        "猫",
+        "メディア掲載OK",
+        "メディア掲載OKショップ",
+        "もちふぃった〜"
+      ],
       "variants": [
         {
           "id": "avtr_72074627-7a74-4f52-9220-91b6d05bb56f",
@@ -292,6 +535,9 @@
       "author": "てぐらるしょっぷ",
       "description": "「るま」と「ころ」のふたご姉妹を収録した、VRChat想定のオリジナル3Dモデル。",
       "boothId": "7931555",
+      "releaseYear": 2026,
+      "releaseDate": "2026/06/02",
+      "baseBody": "ちまてぐ素体",
       "variants": [
         {
           "id": "avtr_cf427f9c-ff3d-4496-9e6b-5421737714a4",
@@ -311,6 +557,8 @@
       "author": "てぐらるしょっぷ",
       "description": "VRChatでの使用を想定したオリジナル3Dモデル『ことうか』。",
       "boothId": "8908108",
+      "releaseYear": 2026,
+      "releaseDate": "2026/11/01",
       "variants": [
         {
           "id": "avtr_ff5fdaad-2421-40d7-9fe7-8638b6d02905",
@@ -325,6 +573,9 @@
       "author": "てぐらるしょっぷ",
       "description": "VRChatでの使用を想定したオリジナル3Dモデル『さなしろ』。",
       "boothId": "7647719",
+      "releaseYear": 2025,
+      "releaseDate": "2025/12/05",
+      "baseBody": "ちまてぐ素体",
       "variants": [
         {
           "id": "avtr_22b7690d-6960-4645-aafa-50fce5659c25",
@@ -339,6 +590,9 @@
       "author": "てぐらるしょっぷ",
       "description": "ふわふわおっとり、マイペースな猫の女の子アバター。",
       "boothId": "7176666",
+      "releaseYear": 2025,
+      "releaseDate": "2025/08/01",
+      "baseBody": "ちまてぐ素体",
       "variants": [
         {
           "id": "avtr_13541b8c-fe1d-4505-9d38-1a52dc778373",
@@ -353,6 +607,9 @@
       "author": "てぐらるしょっぷ",
       "description": "ちいさくてかわいい元気な竜娘アバター。",
       "boothId": "6504608",
+      "releaseYear": 2025,
+      "releaseDate": "2025/01/26",
+      "baseBody": "ちまてぐ素体",
       "variants": [
         {
           "id": "avtr_f97ff73f-4b58-4582-8e3b-90f2161008c5",
@@ -367,6 +624,8 @@
       "author": "てぐらるしょっぷ",
       "description": "VRChatでの使用を想定したオリジナル3Dモデル『つみれ』。",
       "boothId": "6027135",
+      "releaseYear": 2024,
+      "releaseDate": "2024/08/31",
       "variants": [
         {
           "id": "avtr_0ace5e92-362e-4b0b-9d6d-08260dabdb0c",
@@ -381,6 +640,8 @@
       "author": "りみてっどからーず",
       "description": "お歌が大好きなオカメインコモチーフの女の子『ココちゃん』とお友達の『ポポさん』。",
       "boothId": "6857753",
+      "releaseYear": 2025,
+      "releaseDate": "2025/05/10",
       "variants": [
         {
           "id": "avtr_fbcadff4-5918-4575-b049-dfb10bb83722",
@@ -395,6 +656,8 @@
       "author": "りみてっどからーず",
       "description": "ふわふわ漂う好奇心旺盛な女の子「ベル」と、頭の上のちょっとナマイキなカラス「アル」。",
       "boothId": "7876792",
+      "releaseYear": 2026,
+      "releaseDate": "2026/05/28",
       "variants": [
         {
           "id": "avtr_542ebea6-4d6d-4fbc-880d-b9b83b390e97",
@@ -414,6 +677,8 @@
       "author": "りみてっどからーず",
       "description": "いつも眠そうなハムスターの女の子「まろんちゃん」と、まるっこい「マルマル」。",
       "boothId": "8592006",
+      "releaseYear": 2026,
+      "releaseDate": "2026/07/07",
       "variants": [
         {
           "id": "avtr_2f0d4453-53d9-4ac9-b424-65b9a2f15bdf",
@@ -428,6 +693,13 @@
       "author": "ReBorn Lab",
       "description": "VRChat(PC・Quest)およびVRM動作環境での使用を想定したオリジナル3Dアバター。",
       "boothId": "4951411",
+      "releaseYear": 2023,
+      "releaseDate": "2023/07/28",
+      "tags": [
+        "VRM対応",
+        "Quest対応",
+        "ReBORNLab"
+      ],
       "worldId": "wrld_5c55f835-1409-45ca-ac60-67d9f662be67",
       "worldName": "クリエイターズカフェ",
       "variants": [
@@ -444,6 +716,8 @@
       "author": "KIRA★RABI",
       "description": "14種の設定済み表情とPhysBoneを備えた、VRChat向けオリジナル3Dモデル。",
       "boothId": "7532370",
+      "releaseYear": 2025,
+      "releaseDate": "2025/10/14",
       "variants": [
         {
           "id": "avtr_a1c3d4c4-29f8-4bfb-9c87-f14787f2dc7d",
@@ -458,6 +732,11 @@
       "author": "ABYSSAL MANOR",
       "description": "泣き虫なアザラシのホムンクルス・メイドさん。可愛らしいアザラシの姿にも変身可能。",
       "boothId": "6546539",
+      "releaseYear": 2025,
+      "releaseDate": "2025/02/09",
+      "tags": [
+        "Quest対応"
+      ],
       "variants": [
         {
           "id": "avtr_a90c44ff-4635-4196-989b-4b906f34d949",
@@ -467,53 +746,17 @@
       ]
     },
     {
-      "id": "avtr_ac002a93-7986-4d26-8e42-2400469006df",
-      "name": "とらのこ「ちとちゃん」",
-      "author": "かぷちやのぶーす",
-      "description": "かぷちや制作のオリジナル3Dモデル・とらのこ「ちとちゃん」。",
-      "boothId": "4189354",
-      "variants": [
-        {
-          "id": "avtr_ac002a93-7986-4d26-8e42-2400469006df",
-          "label": "通常",
-          "description": "かぷちや制作のオリジナル3Dモデル・とらのこ「ちとちゃん」。"
-        }
-      ]
-    },
-    {
-      "id": "avtr_b7b98612-e751-469e-8447-4a39efcb8237",
-      "name": "うしのこうーちゃん",
-      "author": "かぷちやのぶーす",
-      "description": "かぷちや制作のオリジナル3Dモデル「うしのこうーちゃん」。",
-      "boothId": "2971641",
-      "variants": [
-        {
-          "id": "avtr_b7b98612-e751-469e-8447-4a39efcb8237",
-          "label": "通常",
-          "description": "かぷちや制作のオリジナル3Dモデル「うしのこうーちゃん」。"
-        }
-      ]
-    },
-    {
-      "id": "avtr_1d80abb5-750a-4b01-b3a1-1660ffe35c9a",
-      "name": "ねのひちゃん",
-      "author": "かぷちやのぶーす",
-      "description": "かぷちや制作のオリジナル3Dモデル「ねのひちゃん」。",
-      "boothId": "2441821",
-      "variants": [
-        {
-          "id": "avtr_1d80abb5-750a-4b01-b3a1-1660ffe35c9a",
-          "label": "通常",
-          "description": "かぷちや制作のオリジナル3Dモデル「ねのひちゃん」。"
-        }
-      ]
-    },
-    {
       "id": "avtr_31ecbf94-8a96-4b23-9bbe-35561ff597f1",
       "name": "るるこ -RuRuKo-",
       "author": "ayashiisoshiki",
       "description": "すぐ泣くけど割とアクティブ系ケルベロスのオリジナル3Dモデル。",
       "boothId": "5652176",
+      "releaseYear": 2024,
+      "releaseDate": "2024/04/14",
+      "tags": [
+        "ケモミミ",
+        "ベルルテラーズ"
+      ],
       "variants": [
         {
           "id": "avtr_31ecbf94-8a96-4b23-9bbe-35561ff597f1",
@@ -528,6 +771,13 @@
       "author": "ayashiisoshiki",
       "description": "猛アタックする割にすぐ照れる系キマイラのオリジナル3Dモデル。",
       "boothId": "5947670",
+      "releaseYear": 2024,
+      "releaseDate": "2024/07/26",
+      "tags": [
+        "ギャル",
+        "ケモミミ",
+        "ベルルテラーズ"
+      ],
       "variants": [
         {
           "id": "avtr_3b3b7924-a2b9-4f69-9057-b53dddda9889",
@@ -542,6 +792,12 @@
       "author": "ayashiisoshiki",
       "description": "よく笑ってるけどたまに笑顔が怖い系ヒュドラのオリジナル3Dモデル。",
       "boothId": "6445955",
+      "releaseYear": 2025,
+      "releaseDate": "2025/01/01",
+      "tags": [
+        "ケモミミ",
+        "ベルルテラーズ"
+      ],
       "variants": [
         {
           "id": "avtr_8d832b79-41c7-4dfb-931b-407e9bb98e52",
@@ -556,6 +812,25 @@
       "author": "AugmentedDolls",
       "description": "Puton.制作の、人形の女の子をモチーフにしたオリジナル3Dアバター。",
       "boothId": "5833749",
+      "releaseYear": 2024,
+      "releaseDate": "2024/06/21",
+      "tags": [
+        "少女",
+        "女の子",
+        "人形",
+        "ロングヘア",
+        "武器",
+        "小物",
+        "球体関節人形",
+        "ドール",
+        "破壊",
+        "仮面",
+        "ショットガン",
+        "FX",
+        "3d素材",
+        "精神的恐怖",
+        "3d衣装"
+      ],
       "variants": [
         {
           "id": "avtr_c803e6c1-c6f2-41f3-affa-fa27b4da1c74",
@@ -570,6 +845,17 @@
       "author": "くるるしっぽ",
       "description": "ねむたげなスコティッシュフォールドの女の子アバター。",
       "boothId": "6585077",
+      "releaseYear": 2025,
+      "releaseDate": "2025/02/11",
+      "tags": [
+        "パステル",
+        "ネコミミ",
+        "3Dモデルアバタ",
+        "yumemiru",
+        "ひかるん対応",
+        "リュミィ対応",
+        "くるるんキッズ"
+      ],
       "worldId": "wrld_410e793c-c0b3-4e19-b1ff-a1a67a734bd5",
       "worldName": "くるるしっぽアバター試着室",
       "variants": [
@@ -586,6 +872,12 @@
       "author": "くるるしっぽ",
       "description": "ゲーム大好きな犬の女の子アバター。",
       "boothId": "7827639",
+      "releaseYear": 2026,
+      "releaseDate": "2026/01/09",
+      "tags": [
+        "もちふぃった〜",
+        "リュミィ"
+      ],
       "worldId": "wrld_410e793c-c0b3-4e19-b1ff-a1a67a734bd5",
       "worldName": "くるるしっぽアバター試着室",
       "variants": [
@@ -602,6 +894,18 @@
       "author": "くるるしっぽ",
       "description": "VR世界にやってきた飛べない子ドラゴンちゃんアバター。",
       "boothId": "8393733",
+      "releaseYear": 2026,
+      "releaseDate": "2026/05/22",
+      "tags": [
+        "女の子",
+        "羽",
+        "ドラゴン",
+        "ツインテール",
+        "もちふぃった〜",
+        "ひかるん",
+        "ひかるん対応",
+        "Ryumii"
+      ],
       "worldId": "wrld_410e793c-c0b3-4e19-b1ff-a1a67a734bd5",
       "worldName": "くるるしっぽアバター試着室",
       "variants": [
@@ -618,6 +922,11 @@
       "author": "ニャドラのおみせ",
       "description": "PC版・Quest版対応、軽量で扱いやすいオリジナル3Dモデル『ねずみのくるみ』。",
       "boothId": "5630614",
+      "releaseYear": 2024,
+      "releaseDate": "2024/04/09",
+      "tags": [
+        "Quest対応"
+      ],
       "variants": [
         {
           "id": "avtr_a89f9ef7-8f47-4bee-91b7-6e67346fc43d",
@@ -632,6 +941,8 @@
       "author": "りすきーしょっぷ",
       "description": "VRChatでの使用を想定した、ぽてぽてうさぎの女の子アバター。",
       "boothId": "9241760",
+      "releaseYear": 2026,
+      "releaseDate": "2026/11/28",
       "worldId": "wrld_ce9fd8fa-31d2-404e-a112-2c4a8f1b1892",
       "worldName": "りすきーしょっぷアバターサンプルワールド RS Avatar SAMPLE world",
       "variants": [
@@ -648,6 +959,11 @@
       "author": "T.GardeN",
       "description": "ちゅばき制作のVRChat向けHumanoid 3Dモデル。改変や配信・ゲーム等にも利用可能。",
       "boothId": "2852861",
+      "releaseYear": 2021,
+      "releaseDate": "2021/03/28",
+      "tags": [
+        "オリジナル 3Dキャラクター"
+      ],
       "variants": [
         {
           "id": "",
@@ -662,6 +978,11 @@
       "author": "すてぃあのおみせ",
       "description": "元気な配信者狐っ子の女の子アバター。もちふぃった〜プロファイル付属。",
       "boothId": "9262310",
+      "releaseYear": 2026,
+      "releaseDate": "2026/11/30",
+      "tags": [
+        "すてぃあ"
+      ],
       "worldId": "wrld_75faa0a2-25af-45ec-a274-07989e4f7051",
       "worldName": "すてぃあアバター展示場",
       "variants": [
@@ -678,6 +999,40 @@
       "author": "Pochi by KT",
       "description": "シルバーダップルカラーのミニチュアダックスフンドモチーフ、素材感にこだわったアバター。",
       "boothId": "6626966",
+      "releaseYear": 2025,
+      "releaseDate": "2025/02/28",
+      "tags": [
+        "かわいい",
+        "しっぽ",
+        "犬",
+        "ちびキャラ",
+        "耳",
+        "おしゃれ",
+        "レオタード",
+        "風船",
+        "オシャレ",
+        "カワイイ",
+        "バルーン",
+        "ちび",
+        "ポチ",
+        "目隠れ",
+        "チビキャラ",
+        "なでなで",
+        "けもの耳",
+        "ギミック",
+        "VRM対応",
+        "だっこ",
+        "VRChat想定アバター",
+        "目隠れっ娘",
+        "VRChat想定3Dモデル",
+        "ちびアバター",
+        "目隠れヘア",
+        "PochibyKT",
+        "KyousukeTakagi",
+        "高木恭介",
+        "チビアバター",
+        "もちふぃった〜"
+      ],
       "worldId": "wrld_c4029274-90b1-4d35-a1ea-e2ea9ae5d5b4",
       "worldName": "PochiWorld",
       "variants": [
@@ -694,6 +1049,11 @@
       "author": "寺井カントリー|Terai Country",
       "description": "寺井制作のVRChat向けオリジナル3Dモデル『とらお』。",
       "boothId": "7767291",
+      "releaseYear": 2026,
+      "releaseDate": "2026/01/13",
+      "tags": [
+        "もちふぃった〜"
+      ],
       "worldId": "wrld_6c5c0722-6c2d-4ce4-8a4c-1fa170f3c04d",
       "worldName": "Terai's Avatar World",
       "variants": [
@@ -715,6 +1075,11 @@
       "author": "寺井カントリー|Terai Country",
       "description": "寺井制作のVRChat向けオリジナル3Dモデル『チロア』。",
       "boothId": "8337778",
+      "releaseYear": 2026,
+      "releaseDate": "2026/05/24",
+      "tags": [
+        "もちふぃった〜"
+      ],
       "worldId": "wrld_6c5c0722-6c2d-4ce4-8a4c-1fa170f3c04d",
       "worldName": "Terai's Avatar World",
       "variants": [
@@ -731,6 +1096,11 @@
       "author": "寺井カントリー|Terai Country",
       "description": "寺井制作のVRChat向けオリジナル3Dモデル『てんちる』。",
       "boothId": "7980331",
+      "releaseYear": 2026,
+      "releaseDate": "2026/03/01",
+      "tags": [
+        "もちふぃった〜"
+      ],
       "worldId": "wrld_6c5c0722-6c2d-4ce4-8a4c-1fa170f3c04d",
       "worldName": "Terai's Avatar World",
       "variants": [
@@ -762,6 +1132,11 @@
       "author": "寺井カントリー|Terai Country",
       "description": "寺井制作のVRChat向けオリジナル3Dモデル『なのでび』。",
       "boothId": "7334826",
+      "releaseYear": 2025,
+      "releaseDate": "2025/09/03",
+      "tags": [
+        "もちふぃった〜"
+      ],
       "worldId": "wrld_6c5c0722-6c2d-4ce4-8a4c-1fa170f3c04d",
       "worldName": "Terai's Avatar World",
       "variants": [
@@ -793,6 +1168,24 @@
       "author": "はいぱーつよつよ",
       "description": "狼の力を獲りこんだ狼堕ち赤ずきんアバター。大きなハサミで宿敵の狼をかっさばこう！",
       "boothId": "9214533",
+      "releaseYear": 2026,
+      "releaseDate": "2026/11/30",
+      "tags": [
+        "かわいい",
+        "童話",
+        "狼",
+        "ケモミミ",
+        "しっぽ",
+        "デフォルメ",
+        "犬",
+        "赤ずきん",
+        "ちびキャラ",
+        "ちび",
+        "アバターギミック",
+        "もちふぃった〜",
+        "テンリちゃん",
+        "Tenri"
+      ],
       "variants": [
         {
           "id": "avtr_5328eaeb-dc9e-425d-9d3f-0575de274f2d",
@@ -807,6 +1200,16 @@
       "author": "ALPHANO",
       "description": "VRChatワールド「Hwabon Night」公式マスコット。夜のホームで皆を迎える駅員さん。",
       "boothId": "6011632",
+      "releaseYear": 2024,
+      "releaseDate": "2024/11/05",
+      "tags": [
+        "Winter",
+        "VTuber",
+        "Train",
+        "Toy",
+        "FacialTracking",
+        "EirinNight"
+      ],
       "variants": [
         {
           "id": "",
@@ -821,6 +1224,13 @@
       "author": "ALPHANO",
       "description": "VRChatワールド「Hwabon Night」の昼の時間帯を担当する駅務員アバター。",
       "boothId": "8683661",
+      "releaseYear": 2026,
+      "releaseDate": "2026/09/25",
+      "tags": [
+        "VRChat 3Dモデル",
+        "3D衣装",
+        "BAMi"
+      ],
       "variants": [
         {
           "id": "",
@@ -835,6 +1245,11 @@
       "author": "yappari",
       "description": "VRChat(PC版)想定のオリジナル3Dモデル。EXメニュー着せ替え・もちふぃった〜対応。",
       "boothId": "7654788",
+      "releaseYear": 2025,
+      "releaseDate": "2025/12/01",
+      "tags": [
+        "もちふぃった〜"
+      ],
       "variants": [
         {
           "id": "avtr_e3ac1ecb-24eb-4ba2-8ce5-9f8f63611d9c",
@@ -849,6 +1264,12 @@
       "author": "yappari",
       "description": "ホバーモーション搭載のオリジナル3Dモデル。「チロ」と共通素体を使用。",
       "boothId": "8294870",
+      "releaseYear": 2026,
+      "releaseDate": "2026/05/15",
+      "baseBody": "チロ・エコー共通素体",
+      "tags": [
+        "もちふぃった〜"
+      ],
       "variants": [
         {
           "id": "avtr_fc0aaa47-c42e-4c96-a537-b45f44d4aa43",
@@ -863,6 +1284,12 @@
       "author": "yappari",
       "description": "VRChat(PC版)想定のオリジナル3Dモデル「チロ」。もちふぃった〜対応。",
       "boothId": "9069416",
+      "releaseYear": 2026,
+      "releaseDate": "2026/11/05",
+      "baseBody": "チロ・エコー共通素体",
+      "tags": [
+        "もちふぃった〜"
+      ],
       "variants": [
         {
           "id": "avtr_6b67cd9b-4b9f-4c6f-99c6-bfdb000e155a",
@@ -877,6 +1304,13 @@
       "author": "CHIWA堂",
       "description": "イラストのようにやわらかく可愛いねずみの女の子。パルフィと共通素体で着せ替え可能。",
       "boothId": "7163384",
+      "releaseYear": 2025,
+      "releaseDate": "2025/07/12",
+      "baseBody": "パルフィ・ルクリリ共通素体",
+      "tags": [
+        "ケモミミ",
+        "ネズミ"
+      ],
       "variants": [
         {
           "id": "",
@@ -891,6 +1325,12 @@
       "author": "がるるうさぎ",
       "description": "がるうさ制作のVRChat想定オリジナル3Dモデル。もちふぃった〜変換プロファイル同梱。",
       "boothId": "8358840",
+      "releaseYear": 2026,
+      "releaseDate": "2026/05/19",
+      "tags": [
+        "もちふぃった〜",
+        "変換プロファイル"
+      ],
       "worldId": "wrld_da725c81-1947-498d-8694-b44157d98b51",
       "worldName": "「カロル -Karoru-」試着ワールド",
       "variants": [
@@ -907,6 +1347,12 @@
       "author": "アノマラボ-Anomaly;LAB",
       "description": "VRChat想定のオリジナル3Dモデル。VRM同梱で幅広いプラットフォームに対応。",
       "boothId": "4296577",
+      "releaseYear": 2022,
+      "releaseDate": "2022/11/05",
+      "tags": [
+        "モンスター娘",
+        "VRM対応"
+      ],
       "variants": [
         {
           "id": "",
@@ -921,6 +1367,13 @@
       "author": "きどわっと電子",
       "description": "無邪気なひよこの女の子アバター。PC版・Mobile版VRChat両対応。",
       "boothId": "7673903",
+      "releaseYear": 2025,
+      "releaseDate": "2025/11/21",
+      "tags": [
+        "鳥",
+        "ひよこ",
+        "Quest対応"
+      ],
       "variants": [
         {
           "id": "avtr_31dd3cba-9d33-44e7-8d32-5d7972bd38c6",
@@ -945,6 +1398,12 @@
       "author": "wennie1020",
       "description": "VRChatでの使用を想定したオリジナル3Dモデル『ぽる Poru』。",
       "boothId": "5672415",
+      "releaseYear": 2024,
+      "releaseDate": "2024/04/21",
+      "tags": [
+        "男性モデル",
+        "男性アバター"
+      ],
       "variants": [
         {
           "id": "",
@@ -959,6 +1418,8 @@
       "author": "COCODELIC",
       "description": "Knottt制作のVRChat(SDK3.7+)対応オリジナル3Dモデル『Mao-まお-』。",
       "boothId": "6050018",
+      "releaseYear": 2024,
+      "releaseDate": "2024/12/22",
       "variants": [
         {
           "id": "",
@@ -973,6 +1434,14 @@
       "author": "段ボールでできた店",
       "description": "麻雀がモチーフの雀士の女の子。PC・Quest対応で伊鷹共通素体「もちあくま」使用。",
       "boothId": "7648079",
+      "releaseYear": 2025,
+      "releaseDate": "2025/12/06",
+      "baseBody": "もちあくま",
+      "tags": [
+        "Quest対応",
+        "麻雀モチーフ",
+        "もちあくま"
+      ],
       "variants": [
         {
           "id": "avtr_5ce56fc1-7819-49e8-b8c2-825cc5528262",
@@ -987,6 +1456,12 @@
       "author": "もち山金魚",
       "description": "あおくてすずやかな雰囲気のオリジナル3Dモデル。Quest対応モデル同梱。",
       "boothId": "2299745",
+      "releaseYear": 2020,
+      "releaseDate": "2020/08/30",
+      "tags": [
+        "Quest対応",
+        "Mobile対応"
+      ],
       "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
       "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
       "variants": [
@@ -1003,6 +1478,8 @@
       "author": "もち山金魚",
       "description": "すずらんモチーフの女の子。大きな園芸ばさみを背負い、すました表情が魅力。",
       "boothId": "2408707",
+      "releaseYear": 2020,
+      "releaseDate": "2020/10/06",
       "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
       "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
       "variants": [
@@ -1019,6 +1496,12 @@
       "author": "もち山金魚",
       "description": "水仙モチーフの食いしんぼうな小さい女の子。無邪気な12表情＆Quest対応モデル同梱。",
       "boothId": "2693309",
+      "releaseYear": 2021,
+      "releaseDate": "2021/01/29",
+      "tags": [
+        "Quest対応",
+        "Mobile対応"
+      ],
       "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
       "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
       "variants": [
@@ -1035,6 +1518,11 @@
       "author": "もち山金魚",
       "description": "ピクニックバスケットを持ったくま耳の女の子。控えめに動く耳やバスケット固定機能付き。",
       "boothId": "3117795",
+      "releaseYear": 2021,
+      "releaseDate": "2021/07/27",
+      "tags": [
+        "くま耳"
+      ],
       "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
       "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
       "variants": [
@@ -1051,6 +1539,14 @@
       "author": "もち山金魚",
       "description": "インドアな雰囲気の部屋着のたれ耳うさぎ。小さな尻尾付きでPC・Quest両対応。",
       "boothId": "3550881",
+      "releaseYear": 2022,
+      "releaseDate": "2022/01/06",
+      "baseBody": "うささき・れんずちゃん共通素体",
+      "tags": [
+        "Quest対応",
+        "Fallback対応",
+        "Mobile対応"
+      ],
       "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
       "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
       "variants": [
@@ -1067,6 +1563,14 @@
       "author": "もち山金魚",
       "description": "ちいさくて表情豊かな犬の女の子。PC・Quest両対応のまめふれんず共通素体アバター。",
       "boothId": "4340548",
+      "releaseYear": 2022,
+      "releaseDate": "2022/11/24",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "Quest対応",
+        "まめふれんず",
+        "Mobile対応"
+      ],
       "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
       "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
       "variants": [
@@ -1083,6 +1587,14 @@
       "author": "もち山金魚",
       "description": "けだるげな猫の女の子。PC・Mobile両対応のまめふれんず共通素体アバター。",
       "boothId": "5813187",
+      "releaseYear": 2024,
+      "releaseDate": "2024/06/11",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "Quest対応",
+        "まめふれんず",
+        "Mobile対応"
+      ],
       "worldId": "wrld_9bde070f-8179-403a-9f0d-417610ec58b6",
       "worldName": "MOCHIYAMA KINGYO Avatar World - もち山金魚アバターワールド",
       "variants": [
@@ -1099,6 +1611,17 @@
       "author": "1058mart",
       "description": "ハチミツ＆トッピングたっぷりチュロスがモチーフのネズミの子。ローラースケートで走り回れる。",
       "boothId": "9359131",
+      "releaseYear": 2026,
+      "releaseDate": "2026/12/14",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "ネズミ",
+        "ドーナッツ",
+        "サイリウム",
+        "チュロス",
+        "ローラースケート",
+        "まめふれんず"
+      ],
       "variants": [
         {
           "id": "avtr_585bad7d-857b-4dec-b24c-fb01555fa0e8",
@@ -1113,6 +1636,14 @@
       "author": "缶詰茶房 物販コーナー",
       "description": "愛に飢えたお兄さん。あなたの理想の「かわいい」や「かっこいい」姿になって現れる。",
       "boothId": "8405335",
+      "releaseYear": 2026,
+      "releaseDate": "2026/06/06",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "blend",
+        "男性アバター",
+        "まめふれんず"
+      ],
       "worldId": "wrld_c82768fc-8448-465e-b69a-9b681729898f",
       "worldName": "本物！缶詰茶房公式・簡易アバター試着室",
       "variants": [
@@ -1124,27 +1655,21 @@
       ]
     },
     {
-      "id": "avtr_3967ef45-dda4-4204-b659-f8c2fb6f62d9",
-      "name": "ぴかすす",
-      "author": "rls-house",
-      "description": "遠い昔の友人と再会するため地上へ降り立った、天を翔ける少女アバター。",
-      "boothId": "8362427",
-      "worldId": "wrld_cd82f865-7e02-4d60-b6b3-d9ba69f59b79",
-      "worldName": "筆禍アバターワールド！",
-      "variants": [
-        {
-          "id": "avtr_3967ef45-dda4-4204-b659-f8c2fb6f62d9",
-          "label": "通常",
-          "description": "遠い昔の友人と再会するため地上へ降り立った、天を翔ける少女アバター。"
-        }
-      ]
-    },
-    {
       "id": "avtr_836cfb6b-898b-410a-b802-bcae35b49355",
       "name": "エピボポ -EPBOPO-",
       "author": "かなﾘぁさんち",
       "description": "よく動く長い尻尾が特徴的なロボットアバター。まめふれんず対応。",
       "boothId": "7872581",
+      "releaseYear": 2026,
+      "releaseDate": "2026/02/28",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "ロボット",
+        "サブアーム",
+        "Quest対応",
+        "まめふれんず",
+        "Mobile対応"
+      ],
       "variants": [
         {
           "id": "avtr_836cfb6b-898b-410a-b802-bcae35b49355",
@@ -1159,6 +1684,13 @@
       "author": "#のらなべや",
       "description": "コアラがモチーフのヒトの子アバター。Avatar3.0・PhysBone対応。",
       "boothId": "7657739",
+      "releaseYear": 2025,
+      "releaseDate": "2025/11/30",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "まめふれんず",
+        "のらなべや"
+      ],
       "variants": [
         {
           "id": "avtr_e3e80058-eebe-45e7-aa85-77a40f13dcb4",
@@ -1173,6 +1705,12 @@
       "author": "なんか作ろうよ",
       "description": "人見知りジャージシスターのトカゲの子。まめふれんず共通素体を使用。",
       "boothId": "7543853",
+      "releaseYear": 2025,
+      "releaseDate": "2025/10/28",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "まめふれんず"
+      ],
       "variants": [
         {
           "id": "avtr_2e582246-85e6-493e-a079-6d88cb2c1824",
@@ -1187,6 +1725,15 @@
       "author": "Lethal Cats",
       "description": "長毛猫とドラゴンの特徴をあわせ持つふわふわ生き物・ドラゴネッコが人型に化けた子。",
       "boothId": "7525578",
+      "releaseYear": 2025,
+      "releaseDate": "2025/10/13",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "ケモノ",
+        "Quest対応",
+        "まめふれんず",
+        "Mobile対応"
+      ],
       "variants": [
         {
           "id": "",
@@ -1201,6 +1748,24 @@
       "author": "トノダショップ",
       "description": "やんちゃなまめふれ番長！VRChat想定のオリジナル3Dモデル。",
       "boothId": "7374627",
+      "releaseYear": 2025,
+      "releaseDate": "2025/09/12",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "ケモミミ",
+        "少年",
+        "男の子",
+        "男性モデル",
+        "男性アバター",
+        "Quest対応",
+        "クエスト対応モデル",
+        "クエスト対応",
+        "少年アバター",
+        "quest対応アバター",
+        "男の子アバター",
+        "オリジナル3Dキャラクター",
+        "まめふれんず"
+      ],
       "variants": [
         {
           "id": "avtr_d887789c-0abc-4854-a851-00101738a780",
@@ -1215,6 +1780,15 @@
       "author": "アマノソラ",
       "description": "満天の浅瀬を渡るほうき星がモチーフのアバター。EXメニューで衣装や端末操作も可能。",
       "boothId": "5702588",
+      "releaseYear": 2025,
+      "releaseDate": "2025/07/30",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "Quest対応",
+        "Bleder",
+        "まめふれんず",
+        "Mobile対応"
+      ],
       "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
       "worldName": "Amanosora Avatar World",
       "variants": [
@@ -1231,6 +1805,14 @@
       "author": "rls-house",
       "description": "大きな角と尻尾を持つ大酒飲みの女の子。“神の酒”を求めて飲み歩くまめふれんず2期生。",
       "boothId": "6641745",
+      "releaseYear": 2025,
+      "releaseDate": "2025/02/27",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "まめふれんず",
+        "まめふれんず対応要素",
+        "イオ・ドラゴニュート"
+      ],
       "worldId": "wrld_1395cba3-f78e-47dc-9436-bafaa9c5f2d8",
       "worldName": "イオ・ドラゴニュート試着会",
       "variants": [
@@ -1247,6 +1829,13 @@
       "author": "#のらなべや",
       "description": "ライオンがモチーフのヒトの子アバター。Avatar3.0・PhysBone対応。",
       "boothId": "6358495",
+      "releaseYear": 2024,
+      "releaseDate": "2024/12/06",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "まめふれんず",
+        "のらなべや"
+      ],
       "variants": [
         {
           "id": "avtr_a24d6213-085d-45f3-97ed-e6e0e394ef8e",
@@ -1261,6 +1850,18 @@
       "author": "塩トローチ",
       "description": "カタツムリ・雫・アウトドアをイメージした、ちょっと中性的な女の子アバター。",
       "boothId": "6289095",
+      "releaseYear": 2024,
+      "releaseDate": "2024/11/21",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "花柄",
+        "かたつむり",
+        "カタツムリ",
+        "巻き貝",
+        "水色髪",
+        "Quest対応",
+        "まめふれんず"
+      ],
       "variants": [
         {
           "id": "avtr_c02e6131-9cd8-4105-8c26-1c4b3512af14",
@@ -1275,6 +1876,17 @@
       "author": "afro-da-afro`s shop",
       "description": "VRChat・Cluster想定のオリジナル3Dモデル。ユニークな口元と表情が特徴。",
       "boothId": "6044846",
+      "releaseYear": 2024,
+      "releaseDate": "2024/08/29",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "多肉植物",
+        "VRM対応",
+        "Quest対応",
+        "quest対応アバター",
+        "まめふれんず",
+        "イサナイ・ヌク"
+      ],
       "worldId": "wrld_00380e27-0a76-4634-8846-41ca50be22b5",
       "worldName": "イサナイ・ヌク［Isanai_Nuku］試着会場",
       "variants": [
@@ -1291,6 +1903,12 @@
       "author": "rls-house",
       "description": "神の血を引く黒猫の少女。神様見習いとしてあちこちの世界で修業を続けている。",
       "boothId": "5955835",
+      "releaseYear": 2024,
+      "releaseDate": "2024/07/28",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "まめふれんず"
+      ],
       "worldId": "wrld_117c6fd4-3ac5-4a44-8220-600d47403105",
       "worldName": "Vket2024S Bewitched Forest Noctorl - DREAM",
       "variants": [
@@ -1307,6 +1925,17 @@
       "author": "1058mart",
       "description": "和菓子モチーフの照れ屋な豆狸の子。EXメニューでお菓子の姿やケモ姿に変身可能。",
       "boothId": "5748454",
+      "releaseYear": 2024,
+      "releaseDate": "2024/05/18",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "ケモノ",
+        "和風",
+        "お菓子",
+        "狸",
+        "まめふれんず",
+        "まめふれんず対応"
+      ],
       "worldId": "wrld_047bfb9d-2d71-4eec-ba64-7ef89adda0e0",
       "worldName": "1058mart World2026",
       "variants": [
@@ -1323,6 +1952,18 @@
       "author": "かなﾘぁさんち",
       "description": "そよ風が似合うウグイスの男の子アバター。まめふれんず対応。",
       "boothId": "5673586",
+      "releaseYear": 2024,
+      "releaseDate": "2024/04/30",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "鳥",
+        "少年",
+        "男の子",
+        "小鳥",
+        "ウグイス",
+        "Quest対応",
+        "まめふれんず"
+      ],
       "variants": [
         {
           "id": "avtr_8acb5603-bdee-4165-8e36-3f715eca6941",
@@ -1337,6 +1978,14 @@
       "author": "アマノソラ",
       "description": "庭園のひと時にとまった蝶々がモチーフ。動く歯車が映し出されるきらめく羽が特徴。",
       "boothId": "4256853",
+      "releaseYear": 2024,
+      "releaseDate": "2024/04/08",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "Quest対応",
+        "まめふれんず",
+        "Mobile対応"
+      ],
       "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
       "worldName": "Amanosora Avatar World",
       "variants": [
@@ -1353,6 +2002,12 @@
       "author": "アマノソラ",
       "description": "色褪せる海竜の姫君がモチーフのアバター。EXメニューで衣装や前髪アレンジが可能。",
       "boothId": "6067461",
+      "releaseYear": 2025,
+      "releaseDate": "2025/05/08",
+      "tags": [
+        "Quest対応",
+        "Mobile対応"
+      ],
       "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
       "worldName": "Amanosora Avatar World",
       "variants": [
@@ -1369,6 +2024,12 @@
       "author": "アマノソラ",
       "description": "白亜まとう悪魔がモチーフ。揺れると先端が光る髪や手と連動する翼が特徴。",
       "boothId": "4472191",
+      "releaseYear": 2023,
+      "releaseDate": "2023/07/07",
+      "tags": [
+        "Quest対応",
+        "Mobile対応"
+      ],
       "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
       "worldName": "Amanosora Avatar World",
       "variants": [
@@ -1385,6 +2046,8 @@
       "author": "アマノソラ",
       "description": "灰色を帯びた天使がモチーフ。手と連動する翼やゆらめく不気味なツノが特徴。",
       "boothId": "4321056",
+      "releaseYear": 2023,
+      "releaseDate": "2023/01/20",
       "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
       "worldName": "Amanosora Avatar World",
       "variants": [
@@ -1401,6 +2064,8 @@
       "author": "アマノソラ",
       "description": "海をたゆたう透明なクラゲがモチーフ。水中のように揺れる髪と差し込む光が特徴。",
       "boothId": "4183223",
+      "releaseYear": 2022,
+      "releaseDate": "2022/10/06",
       "worldId": "wrld_1067e045-4dbf-4397-a962-13be00a1ef8f",
       "worldName": "Amanosora Avatar World",
       "variants": [
@@ -1417,6 +2082,12 @@
       "author": "えも研",
       "description": "ちょっぴり気だるげでおちゃめな猫又の女の子。しっぽの靴下と小判ギミックが特徴。",
       "boothId": "6654988",
+      "releaseYear": 2025,
+      "releaseDate": "2025/03/02",
+      "baseBody": "えも研素体",
+      "tags": [
+        "アズキ(えも研)"
+      ],
       "worldId": "wrld_1399bfbd-fd58-43a1-870e-1697d6405bac",
       "worldName": "えもラボ（仮） クララとコロネの試着室",
       "variants": [
@@ -1433,6 +2104,12 @@
       "author": "えも研",
       "description": "チャーミングでふわふわもこもこな女の子。おいしそうなツノ（パン）は取って食べられる。",
       "boothId": "5776079",
+      "releaseYear": 2024,
+      "releaseDate": "2024/08/08",
+      "baseBody": "えも研素体",
+      "tags": [
+        "コロネ(えも研)"
+      ],
       "worldId": "wrld_1399bfbd-fd58-43a1-870e-1697d6405bac",
       "worldName": "えもラボ（仮） クララとコロネの試着室",
       "variants": [
@@ -1449,6 +2126,12 @@
       "author": "えも研",
       "description": "タコモチーフの不思議な子。ゆるゆるの長い袖が特徴。",
       "boothId": "5484178",
+      "releaseYear": 2024,
+      "releaseDate": "2024/02/14",
+      "baseBody": "えも研素体",
+      "tags": [
+        "クララ(えも研)"
+      ],
       "worldId": "wrld_1399bfbd-fd58-43a1-870e-1697d6405bac",
       "worldName": "えもラボ（仮） クララとコロネの試着室",
       "variants": [
@@ -1465,6 +2148,15 @@
       "author": "Sahket(さふけっと)",
       "description": "耳がでかすぎる個性派アバター。みみもぎバトルや100種の表情シェイプを搭載。",
       "boothId": "6199796",
+      "releaseYear": 2024,
+      "releaseDate": "2024/12/18",
+      "tags": [
+        "psd",
+        "blend",
+        "VRC想定アバター",
+        "ミミガー",
+        "もちふぃった〜"
+      ],
       "worldId": "wrld_068ce434-aba3-4fac-9529-10512c2326a1",
       "worldName": "さふけっとアバター試着室⁄Sahket Sample Avatar Room",
       "variants": [
@@ -1481,6 +2173,11 @@
       "author": "こまいぬ通り",
       "description": "こまいぬ通り制作のVRChat向けオリジナル3Dモデル『ネメシス -Nemesis-』。",
       "boothId": "5986971",
+      "releaseYear": 2024,
+      "releaseDate": "2024/08/11",
+      "tags": [
+        "狼"
+      ],
       "worldId": "wrld_113e409b-5454-493c-b75a-a9bad8820078",
       "worldName": "「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -",
       "variants": [
@@ -1497,6 +2194,11 @@
       "author": "こまいぬ通り",
       "description": "生命属性の、ぽやっとした龍の女の子アバター。",
       "boothId": "6663666",
+      "releaseYear": 2025,
+      "releaseDate": "2025/07/11",
+      "tags": [
+        "ドラゴン"
+      ],
       "worldId": "wrld_113e409b-5454-493c-b75a-a9bad8820078",
       "worldName": "「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -",
       "variants": [
@@ -1513,6 +2215,12 @@
       "author": "こまいぬ通り",
       "description": "元気いっぱいな狐の神様アバター。Quest対応も収録。",
       "boothId": "4726283",
+      "releaseYear": 2023,
+      "releaseDate": "2023/04/30",
+      "baseBody": "ネメシス・エルシオン素体",
+      "tags": [
+        "狐娘"
+      ],
       "worldId": "wrld_113e409b-5454-493c-b75a-a9bad8820078",
       "worldName": "「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -",
       "variants": [
@@ -1529,6 +2237,12 @@
       "author": "こまいぬ通り",
       "description": "ちっちゃな竜の女の子アバター。Quest対応パッケージも同梱。",
       "boothId": "4020492",
+      "releaseYear": 2022,
+      "releaseDate": "2022/07/22",
+      "tags": [
+        "ドラゴン",
+        "竜娘"
+      ],
       "worldId": "wrld_113e409b-5454-493c-b75a-a9bad8820078",
       "worldName": "「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -",
       "variants": [
@@ -1545,6 +2259,33 @@
       "author": "ウガミ屋",
       "description": "邪神を崇める司祭のオリジナル3Dモデル『邪教ちゃん』。",
       "boothId": "9012164",
+      "releaseYear": 2026,
+      "releaseDate": "2026/10/19",
+      "tags": [
+        "Tシャツ",
+        "ハロウィン",
+        "ブーツ",
+        "モンスター娘",
+        "悪魔",
+        "羽",
+        "触手",
+        "食べ物",
+        "ドラゴン",
+        "帽子",
+        "角",
+        "チェーン",
+        "スカート",
+        "ジト目",
+        "クトゥルフ",
+        "シスター",
+        "鎖",
+        "仮装",
+        "邪神",
+        "Food",
+        "デフォルメキャラ",
+        "ドラゴン娘",
+        "シスター服"
+      ],
       "variants": [
         {
           "id": "avtr_f1898fe3-784c-4490-8d70-73f8c2a6c0e1",
@@ -1559,6 +2300,16 @@
       "author": "かなﾘぁさんち",
       "description": "泣き虫な星の天使の男の子アバター。",
       "boothId": "4593994",
+      "releaseYear": 2023,
+      "releaseDate": "2023/03/31",
+      "tags": [
+        "男の娘",
+        "少年",
+        "男性アバター",
+        "VRM対応",
+        "uenomigi",
+        "うえのみぎ"
+      ],
       "variants": [
         {
           "id": "avtr_db242864-c4f6-49bc-a75b-2325d0f213b6",
@@ -1573,6 +2324,8 @@
       "author": "ちよのお店",
       "description": "コウモリをモチーフにした小さな女の子アバター。",
       "boothId": "9329084",
+      "releaseYear": 2026,
+      "releaseDate": "2026/12/10",
       "variants": [
         {
           "id": "avtr_17f02b5f-82c1-4749-99e0-a8fbc220e19a",
@@ -1587,6 +2340,19 @@
       "author": "MOTI",
       "description": "「ローポリって、かわいい」がテーマのmotilopoシリーズ第4弾。PC・Quest・Mobile対応。",
       "boothId": "7772572",
+      "releaseYear": 2025,
+      "releaseDate": "2025/12/27",
+      "baseBody": "motilopo",
+      "tags": [
+        "悪魔",
+        "羽",
+        "ローポリ",
+        "角",
+        "セーラー",
+        "VRM対応",
+        "Quest対応",
+        "motilopo"
+      ],
       "variants": [
         {
           "id": "avtr_6f0f9bba-765f-4320-b29d-c28bd272d9b4",
@@ -1601,6 +2367,16 @@
       "author": "afro-da-afro`s shop",
       "description": "VRChat・Cluster想定のオリジナル3Dモデル『ネコカモ・タブンソーネ』。VRM付属。",
       "boothId": "4323210",
+      "releaseYear": 2022,
+      "releaseDate": "2022/11/25",
+      "tags": [
+        "VRM対応",
+        "Quest対応",
+        "3Dキャラクターモデル",
+        "vrm model",
+        "quest avatar",
+        "quest vrchat"
+      ],
       "worldId": "wrld_00380e27-0a76-4634-8846-41ca50be22b5",
       "worldName": "イサナイ・ヌク［Isanai_Nuku］試着会場",
       "variants": [
@@ -1617,6 +2393,18 @@
       "author": "afro-da-afro`s shop",
       "description": "VRChat想定のオリジナル3Dモデル『もにもに・コニカ』。VRM付属・フルボディ対応。",
       "boothId": "3647688",
+      "releaseYear": 2022,
+      "releaseDate": "2022/02/12",
+      "tags": [
+        "ロングヘア",
+        "オリジナル作品",
+        "ショートパンツ",
+        "緑髪",
+        "オフショルダー",
+        "VRM対応",
+        "サイハイソックス",
+        "Quest対応"
+      ],
       "worldId": "wrld_00380e27-0a76-4634-8846-41ca50be22b5",
       "worldName": "イサナイ・ヌク［Isanai_Nuku］試着会場",
       "variants": [
@@ -1633,6 +2421,14 @@
       "author": "afro-da-afro`s shop",
       "description": "VRChat想定のオリジナル3Dモデル『うにに』。VRM付属・フルボディトラッキング対応。",
       "boothId": "3088774",
+      "releaseYear": 2021,
+      "releaseDate": "2021/07/01",
+      "tags": [
+        "VRM対応",
+        "Quest対応",
+        "vrm model",
+        "quest avatar"
+      ],
       "worldId": "wrld_00380e27-0a76-4634-8846-41ca50be22b5",
       "worldName": "イサナイ・ヌク［Isanai_Nuku］試着会場",
       "variants": [
@@ -1649,6 +2445,16 @@
       "author": "afro-da-afro`s shop",
       "description": "VRChat・Cluster想定のオリジナル3Dモデル『スレウス』。PC・Mobile対応。",
       "boothId": "8576306",
+      "releaseYear": 2026,
+      "releaseDate": "2026/07/16",
+      "tags": [
+        "眼鏡",
+        "ピンク髪",
+        "サイドテール",
+        "Quest対応",
+        "Quest対応アバター",
+        "Mobile対応"
+      ],
       "worldId": "wrld_00380e27-0a76-4634-8846-41ca50be22b5",
       "worldName": "イサナイ・ヌク［Isanai_Nuku］試着会場",
       "variants": [
@@ -1665,6 +2471,16 @@
       "author": "1058mart",
       "description": "焼き菓子モチーフの縦ロールが可愛いねこの子。両手を広げると手のひらからクッキーが溢れだすギミック付き。",
       "boothId": "5377257",
+      "releaseYear": 2023,
+      "releaseDate": "2023/12/27",
+      "tags": [
+        "少女",
+        "猫",
+        "エプロン",
+        "縦ロール",
+        "猫足",
+        "ケモ脚"
+      ],
       "variants": [
         {
           "id": "avtr_65692eb0-844a-413c-9c75-f17e93d3e693",
@@ -1679,6 +2495,10 @@
       "author": "塩トローチ",
       "description": "まめふれんず3期生として制作中のオリジナル3Dアバター（W.I.P）。",
       "boothId": "",
+      "baseBody": "まめふれんず",
+      "tags": [
+        "まめふれんず"
+      ],
       "variants": [
         {
           "id": "avtr_e6a51cf1-f385-4e9c-b774-5fa891dd2f6e",
