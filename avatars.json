@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "",
+      "id": "avtr_ca275442-e51e-45a8-b32d-cd5d8c0abaa5",
       "name": "ラルフ - Ralph -",
       "author": "ReBorn Lab",
       "description": "VRChat(PC・Quest)およびVRM動作環境での使用を想定したオリジナル3Dアバター。",
@@ -432,8 +432,8 @@
       "worldName": "クリエイターズカフェ",
       "variants": [
         {
-          "id": "",
-          "label": "試着ワールド",
+          "id": "avtr_ca275442-e51e-45a8-b32d-cd5d8c0abaa5",
+          "label": "通常",
           "description": "VRChat(PC・Quest)およびVRM動作環境での使用を想定したオリジナル3Dアバター。"
         }
       ]
@@ -565,7 +565,7 @@
       ]
     },
     {
-      "id": "",
+      "id": "avtr_fb5a9ddd-8b2e-4fe7-be10-0dd8d485a17c",
       "name": "ゆめみる",
       "author": "くるるしっぽ",
       "description": "ねむたげなスコティッシュフォールドの女の子アバター。",
@@ -574,8 +574,8 @@
       "worldName": "くるるしっぽアバター試着室",
       "variants": [
         {
-          "id": "",
-          "label": "試着ワールド",
+          "id": "avtr_fb5a9ddd-8b2e-4fe7-be10-0dd8d485a17c",
+          "label": "通常",
           "description": "ねむたげなスコティッシュフォールドの女の子アバター。"
         }
       ]
@@ -627,7 +627,7 @@
       ]
     },
     {
-      "id": "",
+      "id": "avtr_b9da453f-e8fc-4248-b896-06557fbf9e58",
       "name": "こもも-KOMOMO-",
       "author": "りすきーしょっぷ",
       "description": "VRChatでの使用を想定した、ぽてぽてうさぎの女の子アバター。",
@@ -636,8 +636,8 @@
       "worldName": "りすきーしょっぷアバターサンプルワールド RS Avatar SAMPLE world",
       "variants": [
         {
-          "id": "",
-          "label": "試着ワールド",
+          "id": "avtr_b9da453f-e8fc-4248-b896-06557fbf9e58",
+          "label": "通常",
           "description": "VRChatでの使用を想定した、ぽてぽてうさぎの女の子アバター。"
         }
       ]
@@ -657,7 +657,7 @@
       ]
     },
     {
-      "id": "",
+      "id": "avtr_37980922-e207-40e6-88e1-9a3de946d2e2",
       "name": "リリ",
       "author": "すてぃあのおみせ",
       "description": "元気な配信者狐っ子の女の子アバター。もちふぃった〜プロファイル付属。",
@@ -666,14 +666,14 @@
       "worldName": "すてぃあアバター展示場",
       "variants": [
         {
-          "id": "",
-          "label": "試着ワールド",
+          "id": "avtr_37980922-e207-40e6-88e1-9a3de946d2e2",
+          "label": "通常",
           "description": "元気な配信者狐っ子の女の子アバター。もちふぃった〜プロファイル付属。"
         }
       ]
     },
     {
-      "id": "",
+      "id": "avtr_d8305844-b601-4bad-9195-14f069aefb23",
       "name": "LeotaRiota -レオタリオタ",
       "author": "Pochi by KT",
       "description": "シルバーダップルカラーのミニチュアダックスフンドモチーフ、素材感にこだわったアバター。",
@@ -682,8 +682,8 @@
       "worldName": "PochiWorld",
       "variants": [
         {
-          "id": "",
-          "label": "試着ワールド",
+          "id": "avtr_d8305844-b601-4bad-9195-14f069aefb23",
+          "label": "通常",
           "description": "シルバーダップルカラーのミニチュアダックスフンドモチーフ、素材感にこだわったアバター。"
         }
       ]
@@ -1108,7 +1108,7 @@
       ]
     },
     {
-      "id": "",
+      "id": "avtr_0eb533e1-524e-4ac4-b3d4-a54112a99260",
       "name": "ぐるぐるツノのサーティーン",
       "author": "缶詰茶房 物販コーナー",
       "description": "愛に飢えたお兄さん。あなたの理想の「かわいい」や「かっこいい」姿になって現れる。",
@@ -1117,8 +1117,8 @@
       "worldName": "本物！缶詰茶房公式・簡易アバター試着室",
       "variants": [
         {
-          "id": "",
-          "label": "試着ワールド",
+          "id": "avtr_0eb533e1-524e-4ac4-b3d4-a54112a99260",
+          "label": "通常",
           "description": "愛に飢えたお兄さん。あなたの理想の「かわいい」や「かっこいい」姿になって現れる。"
         }
       ]
@@ -1460,7 +1460,7 @@
       ]
     },
     {
-      "id": "",
+      "id": "avtr_4acd3ae7-9d72-464e-946d-677432926378",
       "name": "みみのこ",
       "author": "Sahket(さふけっと)",
       "description": "耳がでかすぎる個性派アバター。みみもぎバトルや100種の表情シェイプを搭載。",
@@ -1469,8 +1469,8 @@
       "worldName": "さふけっとアバター試着室⁄Sahket Sample Avatar Room",
       "variants": [
         {
-          "id": "",
-          "label": "試着ワールド",
+          "id": "avtr_4acd3ae7-9d72-464e-946d-677432926378",
+          "label": "通常",
           "description": "耳がでかすぎる個性派アバター。みみもぎバトルや100種の表情シェイプを搭載。"
         }
       ]
@@ -1508,7 +1508,7 @@
       ]
     },
     {
-      "id": "",
+      "id": "avtr_b716edb3-7147-4320-be0a-8358d3246250",
       "name": "きなこ -Kinako-",
       "author": "こまいぬ通り",
       "description": "元気いっぱいな狐の神様アバター。Quest対応も収録。",
@@ -1517,14 +1517,14 @@
       "worldName": "「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -",
       "variants": [
         {
-          "id": "",
-          "label": "試着ワールド",
+          "id": "avtr_b716edb3-7147-4320-be0a-8358d3246250",
+          "label": "通常",
           "description": "元気いっぱいな狐の神様アバター。Quest対応も収録。"
         }
       ]
     },
     {
-      "id": "",
+      "id": "avtr_462d76b8-fb05-4e6e-96c1-676edacb0e31",
       "name": "リィ -Lii-",
       "author": "こまいぬ通り",
       "description": "ちっちゃな竜の女の子アバター。Quest対応パッケージも同梱。",
@@ -1533,8 +1533,8 @@
       "worldName": "「こまいぬ通り」アバター試着ワールド - Komainu Street Avatar World -",
       "variants": [
         {
-          "id": "",
-          "label": "試着ワールド",
+          "id": "avtr_462d76b8-fb05-4e6e-96c1-676edacb0e31",
+          "label": "通常",
           "description": "ちっちゃな竜の女の子アバター。Quest対応パッケージも同梱。"
         }
       ]
@@ -1656,6 +1656,34 @@
           "id": "avtr_6ae575d5-ee0d-4ace-a219-7a4fda49ad4d",
           "label": "通常",
           "description": "VRChat・Cluster想定のオリジナル3Dモデル『スレウス』。PC・Mobile対応。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_65692eb0-844a-413c-9c75-f17e93d3e693",
+      "name": "ビスキュイ・ラングドシャ",
+      "author": "1058mart",
+      "description": "焼き菓子モチーフの縦ロールが可愛いねこの子。両手を広げると手のひらからクッキーが溢れだすギミック付き。",
+      "boothId": "5377257",
+      "variants": [
+        {
+          "id": "avtr_65692eb0-844a-413c-9c75-f17e93d3e693",
+          "label": "通常",
+          "description": "焼き菓子モチーフの縦ロールが可愛いねこの子。両手を広げると手のひらからクッキーが溢れだすギミック付き。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_e6a51cf1-f385-4e9c-b774-5fa891dd2f6e",
+      "name": "ファーガ / Phahga",
+      "author": "塩トローチ",
+      "description": "まめふれんず3期生として制作中のオリジナル3Dアバター（W.I.P）。",
+      "boothId": "",
+      "variants": [
+        {
+          "id": "avtr_e6a51cf1-f385-4e9c-b774-5fa891dd2f6e",
+          "label": "通常",
+          "description": "まめふれんず3期生として制作中のオリジナル3Dアバター（W.I.P）。"
         }
       ]
     }
