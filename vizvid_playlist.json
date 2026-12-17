@@ -1,21 +1,251 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17 18:47:43+09:00",
+  "updatedAt": "2026-12-17 19:17:22+09:00",
   "maxSlots": 50,
-  "totalItems": 2,
+  "totalItems": 48,
   "playlists": [
     {
-      "title": "チル・作業用BGM",
+      "title": "ボカロ",
       "items": [
         {
           "slot": 1,
-          "title": "Lofi Girl - beats to relax/study to",
-          "url": "https://www.youtube.com/watch?v=jfKfPfyJRdk"
+          "title": "信仰の作り方 / 重音テトSV",
+          "url": "https://www.youtube.com/watch?v=cI8a_RQBNWk"
         },
         {
           "slot": 2,
-          "title": "Synthwave Radio - beats to chill/game to",
-          "url": "https://www.youtube.com/watch?v=4xDzrJKXOOY"
+          "title": "アクマバライ feat. 雨衣, Gemini, ミク / “Exorcist” ft. Ui, Gemini (TTS), Miku",
+          "url": "https://www.youtube.com/watch?v=TzH5BsJj81Y"
+        },
+        {
+          "slot": 3,
+          "title": "『ミステリー』/ feat.重音テトSV",
+          "url": "https://www.youtube.com/watch?v=dI1j38zsx98"
+        },
+        {
+          "slot": 4,
+          "title": "MIMI - サイエンス (feat.重音テトSV)",
+          "url": "https://www.youtube.com/watch?v=m-bvW4pKT68"
+        },
+        {
+          "slot": 5,
+          "title": "『トリックハート』 / feat.重音テトSV",
+          "url": "https://www.youtube.com/watch?v=uoYegcqyfxE"
+        },
+        {
+          "slot": 6,
+          "title": "プレイバック feat. 初音ミク, 雨衣 / “Playback” ft. Miku, Ui",
+          "url": "https://www.youtube.com/watch?v=8oiyutRI3nI"
+        },
+        {
+          "slot": 7,
+          "title": "ワソダーラソド / 重音テト - Wonberlanb",
+          "url": "https://www.youtube.com/watch?v=sQCn62k1ycs"
+        },
+        {
+          "slot": 8,
+          "title": "バゥムクゥヘン・エンドロゥル / 雨良 feat.初音ミクVS重音テトVS亞北ネル(Baumkuchen End Credits / Amala ft.Miku vs Teto vs Neru)",
+          "url": "https://www.youtube.com/watch?v=Dz5rALpx06M"
+        },
+        {
+          "slot": 9,
+          "title": "暴飲暴食P 「ポキでも」feat. 重音テト",
+          "url": "https://www.youtube.com/watch?v=fLFqtIscKH8"
+        },
+        {
+          "slot": 10,
+          "title": "ピノキオピー - 歌姫失格 feat. 初音ミク / Rejected Diva",
+          "url": "https://www.youtube.com/watch?v=adE8jVLoLPo"
+        },
+        {
+          "slot": 11,
+          "title": "DECO*27 - ジェスチャ feat. 初音ミク",
+          "url": "https://www.youtube.com/watch?v=hDz5oUodoTY"
+        },
+        {
+          "slot": 12,
+          "title": "ピノキオピー - T氏の話を信じるな feat. 初音ミク・重音テト / Don’t Believe in T",
+          "url": "https://www.youtube.com/watch?v=Jtm6ikBIl0g"
+        },
+        {
+          "slot": 13,
+          "title": "テトリス / 重音テトSV",
+          "url": "https://www.youtube.com/watch?v=Soy4jGPHr3g"
+        },
+        {
+          "slot": 14,
+          "title": "オーバーライド - 重音テトSV[吉田夜世]",
+          "url": "https://www.youtube.com/watch?v=LLjfal8jCYI"
+        },
+        {
+          "slot": 15,
+          "title": "混沌ブギ / jon-YAKITORY, 初音ミク -Konton Boogie / jon-YAKITORY, Hatsune Miku-",
+          "url": "https://www.youtube.com/watch?v=1Swg-aBO9eY"
+        },
+        {
+          "slot": 16,
+          "title": "山田PERFECT / jon-YAKITORY, 初音ミク -YAMADA PERFECT / jon-YAKITORY, Hatsune Miku-",
+          "url": "https://www.youtube.com/watch?v=zGMftuCqLhk"
+        },
+        {
+          "slot": 17,
+          "title": "流行アンジェリーナ / jon-YAKITORY feat.初音ミク - Trend Angelina (Official MV)",
+          "url": "https://www.youtube.com/watch?v=mDJXLHPuXQA"
+        },
+        {
+          "slot": 18,
+          "title": "稲葉曇『ラグトレイン』Vo. 歌愛ユキ",
+          "url": "https://www.youtube.com/watch?v=UnIhRpIT7nc"
+        },
+        {
+          "slot": 19,
+          "title": "【MV】イカサマダンス／まふまふ feat. 鏡音リン・レン【VOCALOID】",
+          "url": "https://www.youtube.com/watch?v=p2x6rhF2-K4"
+        },
+        {
+          "slot": 20,
+          "title": "【MV】すーぱーぬこになれんかった／まふまふ feat.鏡音レン",
+          "url": "https://www.youtube.com/watch?v=KkmFgOvttrk"
+        },
+        {
+          "slot": 21,
+          "title": "全部ホントで全部ウソ / ナナヲアカリ",
+          "url": "https://www.youtube.com/watch?v=SlBmv7w1VqY"
+        },
+        {
+          "slot": 22,
+          "title": "【Official Music Video】モミアゲヲシャカアゲヲ￤Momiagewo Shakaagewo",
+          "url": "https://www.youtube.com/watch?v=cirDXY3CkSk"
+        },
+        {
+          "slot": 23,
+          "title": "ちっちゃな私／重音テトSV",
+          "url": "https://www.youtube.com/watch?v=4aFC2oC-wHA"
+        },
+        {
+          "slot": 24,
+          "title": "Yunomi & nicamoq – インドア系ならトラックメイカー",
+          "url": "https://www.youtube.com/watch?v=su0FCBRwVpE"
+        },
+        {
+          "slot": 25,
+          "title": "ウニクラゲ / なみぐる feat.ずんだもん・初音ミク",
+          "url": "https://www.youtube.com/watch?v=gPg_hosThbc"
+        },
+        {
+          "slot": 26,
+          "title": "Yunomi – 大江戸コントローラー (feat. TORIENA) [Bentobox Remix]",
+          "url": "https://www.youtube.com/watch?v=62URRyxcBfQ"
+        },
+        {
+          "slot": 27,
+          "title": "クーネル・エンゲイザー",
+          "url": "https://www.youtube.com/watch?v=sGNOLLOfFwM"
+        },
+        {
+          "slot": 28,
+          "title": "おどロボ / 琴葉姉妹 with ずんだもん",
+          "url": "https://www.youtube.com/watch?v=D_UC0WJmLnc"
+        },
+        {
+          "slot": 29,
+          "title": "ダイナミック自演ズ - \"OhSOS!!! (The Help Me Song)\" Official MV",
+          "url": "https://www.youtube.com/watch?v=tk0yh1Mr_pU"
+        },
+        {
+          "slot": 30,
+          "title": "ピノキオピー - ねぇねぇねぇ。 feat. 鏡音リン・初音ミク / Nee Nee Nee.",
+          "url": "https://www.youtube.com/watch?v=w8yweCungCE"
+        },
+        {
+          "slot": 31,
+          "title": "完全放棄宣言 / ナナヲアカリ",
+          "url": "https://www.youtube.com/watch?v=Vi_asBY5UX8"
+        },
+        {
+          "slot": 32,
+          "title": "太陽ポカポカで草 / なみぐる feat.星界 ずんだもん",
+          "url": "https://www.youtube.com/watch?v=1g1lXfgH_XI"
+        },
+        {
+          "slot": 33,
+          "title": "ピノキオピー - 甘噛みでおねがい feat. 初音ミク / Please Play-Bite",
+          "url": "https://www.youtube.com/watch?v=diVoF2nnHTk"
+        },
+        {
+          "slot": 34,
+          "title": "アイがあるようでないようである / ナナヲアカリ",
+          "url": "https://www.youtube.com/watch?v=oxKa7J9CRNM"
+        },
+        {
+          "slot": 35,
+          "title": "疾風忍殺わらにんじゃ　♪初音ミク",
+          "url": "https://www.youtube.com/watch?v=z1PqHoK4E4A"
+        },
+        {
+          "slot": 36,
+          "title": "もっとはやくそれになりたい！／キノシタ(kinoshita) feat. 音街ウナ",
+          "url": "https://www.youtube.com/watch?v=gq6HBtPzSgU"
+        },
+        {
+          "slot": 37,
+          "title": "キノコがはえてる!! - cosMo＠暴走P feat.音街ウナ・初音ミク",
+          "url": "https://www.youtube.com/watch?v=XwCv6Gm3Q3Q"
+        },
+        {
+          "slot": 38,
+          "title": "神のまにまに - れるりりfeat.ミク&リン&GUMI / At God's Mercy - rerulili feat.Vocaloids",
+          "url": "https://www.youtube.com/watch?v=b2GJcYBoVyg"
+        },
+        {
+          "slot": 39,
+          "title": "トンチンカンフルエンサー ／ 南ノ南 FEAT.くもう&東北きりたん",
+          "url": "https://www.youtube.com/watch?v=BU65Uy_cKk4"
+        },
+        {
+          "slot": 40,
+          "title": "イライラしている！ / じん【Official MV】",
+          "url": "https://www.youtube.com/watch?v=i7HgXE61_N4"
+        },
+        {
+          "slot": 41,
+          "title": "明日の私に幸あれ / ナナヲアカリ",
+          "url": "https://www.youtube.com/watch?v=Z2icQoPrX9M"
+        },
+        {
+          "slot": 42,
+          "title": "おべか / すりぃ feat.重音テト&鏡音レン",
+          "url": "https://www.youtube.com/watch?v=232n-oXTksY"
+        },
+        {
+          "slot": 43,
+          "title": "【MV】お願い！コンコンお稲荷さま - ARM×狐夢想 feat. ななひら",
+          "url": "https://www.youtube.com/watch?v=d0oPe63T6ek"
+        },
+        {
+          "slot": 44,
+          "title": "コぇちっちゃ＜てゴ×ンネ - cosMo＠暴走P feat.可不",
+          "url": "https://www.youtube.com/watch?v=6wUqdA4SuBk"
+        },
+        {
+          "slot": 45,
+          "title": "クモヒトデのうまる砂の上で",
+          "url": "https://www.youtube.com/watch?v=dPQRX8V0QvQ"
+        },
+        {
+          "slot": 46,
+          "title": "巨人の肩から見下ろして / 海茶 feat. 琴葉姉妹",
+          "url": "https://www.youtube.com/watch?v=1Bd_a2gqJBQ"
+        },
+        {
+          "slot": 47,
+          "title": "きゅうくらりん / いよわ feat.可不（Kyu-kurarin / Iyowa feat.Kafu）",
+          "url": "https://www.youtube.com/watch?v=2b1IexhKPz4"
+        },
+        {
+          "slot": 48,
+          "title": "クーネル・エンゲイザー/AЯT arrange",
+          "url": "https://www.youtube.com/watch?v=bkL5lQy3k24"
         }
       ]
     }
