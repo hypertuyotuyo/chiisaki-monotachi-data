@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-17 18:47:03+09:00",
+  "maxSlots": 50,
+  "totalItems": 2,
+  "playlists": [
+    {
+      "title": "チル・作業用BGM",
+      "items": [
+        {
+          "slot": 1,
+          "title": "Lofi Girl - beats to relax/study to",
+          "url": "https://www.youtube.com/watch?v=jfKfPfyJRdk"
+        },
+        {
+          "slot": 2,
+          "title": "Synthwave Radio - beats to chill/game to",
+          "url": "https://www.youtube.com/watch?v=4xDzrJKXOOY"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+name: Build VizVid Playlist
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'vizvid_playlist.txt'
+      - 'scripts/build_vizvid_playlist.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Build vizvid_playlist.json and redirect HTMLs
+        run: python scripts/build_vizvid_playlist.py
+
+      - name: Commit and push generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add vizvid_playlist.json v/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Auto-update VizVid playlist from vizvid_playlist.txt"
+            git push
+          fi
