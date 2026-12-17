@@ -357,7 +357,7 @@
       ]
     },
     {
-      "id": "avtr_01669a10-07e1-49f6-9ad3-1fac17a330a5",
+      "id": "avtr_e7001c29-75c7-4555-ad82-710c88d7928f",
       "name": "AKI",
       "author": "PEPAKO SHOP",
       "description": "耳の大きな狐のキャラクター。VRChat想定のオリジナル3Dモデル。",
@@ -366,7 +366,7 @@
       "releaseDate": "2025/11/28",
       "variants": [
         {
-          "id": "avtr_01669a10-07e1-49f6-9ad3-1fac17a330a5",
+          "id": "avtr_e7001c29-75c7-4555-ad82-710c88d7928f",
           "label": "通常",
           "description": "耳の大きな狐のキャラクター。VRChat想定のオリジナル3Dモデル。"
         }
@@ -1195,7 +1195,7 @@
       ]
     },
     {
-      "id": "",
+      "id": "avtr_61afc906-15e0-4b9d-8a68-4e6c0513b66d",
       "name": "BAMi",
       "author": "ALPHANO",
       "description": "VRChatワールド「Hwabon Night」公式マスコット。夜のホームで皆を迎える駅員さん。",
@@ -1212,8 +1212,8 @@
       ],
       "variants": [
         {
-          "id": "",
-          "label": "未登録",
+          "id": "avtr_61afc906-15e0-4b9d-8a68-4e6c0513b66d",
+          "label": "通常",
           "description": "VRChatワールド「Hwabon Night」公式マスコット。夜のホームで皆を迎える駅員さん。"
         }
       ]
@@ -2486,6 +2486,21 @@
           "id": "avtr_65692eb0-844a-413c-9c75-f17e93d3e693",
           "label": "通常",
           "description": "焼き菓子モチーフの縦ロールが可愛いねこの子。両手を広げると手のひらからクッキーが溢れだすギミック付き。"
+        },
+        {
+          "id": "avtr_1b6ab48e-c9b4-4d36-9bc7-2203c1d1f3fa",
+          "label": "タイプ2",
+          "description": "焼き菓子モチーフの縦ロールが可愛いねこの子。両手を広げると手のひらからクッキーが溢れだすギミック付き。"
+        },
+        {
+          "id": "avtr_20f2f054-db21-4cd2-89c7-f4cc0af37248",
+          "label": "タイプ3",
+          "description": "焼き菓子モチーフの縦ロールが可愛いねこの子。両手を広げると手のひらからクッキーが溢れだすギミック付き。"
+        },
+        {
+          "id": "avtr_fef8504d-7e2f-4d7c-9370-8bcc7e07889a",
+          "label": "タイプ4",
+          "description": "焼き菓子モチーフの縦ロールが可愛いねこの子。両手を広げると手のひらからクッキーが溢れだすギミック付き。"
         }
       ]
     },
@@ -2504,6 +2519,329 @@
           "id": "avtr_e6a51cf1-f385-4e9c-b774-5fa891dd2f6e",
           "label": "通常",
           "description": "まめふれんず3期生として制作中のオリジナル3Dアバター（W.I.P）。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_850aa286-e622-4cd3-a282-1c54049f068d",
+      "name": "炭酸みかん",
+      "author": "Tethpen",
+      "description": "みかんと炭酸飲料がモチーフのVRChat向けオリジナル3Dモデル。",
+      "boothId": "5091987",
+      "releaseYear": 2023,
+      "releaseDate": "2023/09/23",
+      "variants": [
+        {
+          "id": "avtr_850aa286-e622-4cd3-a282-1c54049f068d",
+          "label": "通常",
+          "description": "みかんと炭酸飲料がモチーフのVRChat向けオリジナル3Dモデル。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_90edf78f-6b2e-478c-b99f-eff24768806a",
+      "name": "るる -Ruru-",
+      "author": "hehzs",
+      "description": "魔法使いモチーフの猫耳デフォルメ女の子アバター。",
+      "boothId": "4991522",
+      "releaseYear": 2023,
+      "releaseDate": "2023/09/02",
+      "tags": [
+        "魔法使い",
+        "魔法",
+        "猫",
+        "VRM対応"
+      ],
+      "variants": [
+        {
+          "id": "avtr_90edf78f-6b2e-478c-b99f-eff24768806a",
+          "label": "通常",
+          "description": "魔法使いモチーフの猫耳デフォルメ女の子アバター。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_6748cf78-758f-42c2-aa3f-acfab3eef734",
+      "name": "ババナ -Babana-",
+      "author": "hehzs",
+      "description": "HeHZS制作のVRChat向けデフォルメオリジナル3Dモデル。Quest対応。",
+      "boothId": "5575621",
+      "releaseYear": 2024,
+      "releaseDate": "2024/04/13",
+      "tags": [
+        "Quest対応"
+      ],
+      "variants": [
+        {
+          "id": "avtr_6748cf78-758f-42c2-aa3f-acfab3eef734",
+          "label": "通常",
+          "description": "HeHZS制作のVRChat向けデフォルメオリジナル3Dモデル。Quest対応。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_e45ccf1a-08c0-48c4-997c-10df5dc4d79b",
+      "name": "れんずちゃん",
+      "author": "Gugenka",
+      "description": "かめ山デザイン、丸メガネが似合う表情豊かな女の子アバター。うささきと共通素体でQuest対応。",
+      "boothId": "5451830",
+      "releaseYear": 2024,
+      "releaseDate": "2024/02/09",
+      "baseBody": "うささき・れんずちゃん共通素体",
+      "tags": [
+        "Quest対応",
+        "うささき"
+      ],
+      "variants": [
+        {
+          "id": "avtr_e45ccf1a-08c0-48c4-997c-10df5dc4d79b",
+          "label": "通常",
+          "description": "かめ山デザイン、丸メガネが似合う表情豊かな女の子アバター。うささきと共通素体でQuest対応。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_e5622ded-e017-4e83-a8de-05cdc57fcd48",
+      "name": "毒島モリミ",
+      "author": "てんむす屋",
+      "description": "「やばい！めちゃくちゃ！とんでもない！治安わるわるガール！」がコンセプトのカートゥーン調アバター。",
+      "boothId": "6135169",
+      "releaseYear": 2024,
+      "releaseDate": "2024/09/28",
+      "tags": [
+        "カートゥーン"
+      ],
+      "variants": [
+        {
+          "id": "avtr_e5622ded-e017-4e83-a8de-05cdc57fcd48",
+          "label": "通常",
+          "description": "「やばい！めちゃくちゃ！とんでもない！治安わるわるガール！」がコンセプトのカートゥーン調アバター。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_3fd2f369-20b0-4cb2-a78e-975d63173e9d",
+      "name": "ミミコ -Mimiko-",
+      "author": "LUCKY FAFA",
+      "description": "もちふぃった〜用データ同梱でまめひなた等の衣装にも対応したVRChat向け女の子アバター。",
+      "boothId": "6927386",
+      "releaseYear": 2025,
+      "releaseDate": "2025/05/15",
+      "tags": [
+        "VRM対応",
+        "Live2D",
+        "Warudo対応",
+        "もちふぃった〜"
+      ],
+      "variants": [
+        {
+          "id": "avtr_3fd2f369-20b0-4cb2-a78e-975d63173e9d",
+          "label": "通常",
+          "description": "もちふぃった〜用データ同梱でまめひなた等の衣装にも対応したVRChat向け女の子アバター。"
+        },
+        {
+          "id": "avtr_81b3731b-a81a-4fe2-9189-1a3eea204d9e",
+          "label": "タイプ2",
+          "description": "もちふぃった〜用データ同梱でまめひなた等の衣装にも対応したVRChat向け女の子アバター。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_89fbad2a-215c-440a-b3cf-58713f209746",
+      "name": "ラーシャ -Rasha-",
+      "author": "aonoid",
+      "description": "明るいところが苦手な深海ザメの女の子アバター。ケレピと共通素体。",
+      "boothId": "6847569",
+      "releaseYear": 2025,
+      "releaseDate": "2025/05/14",
+      "baseBody": "ケレピ・ラーシャ共通素体",
+      "tags": [
+        "もちふぃった〜",
+        "サメ"
+      ],
+      "variants": [
+        {
+          "id": "avtr_89fbad2a-215c-440a-b3cf-58713f209746",
+          "label": "通常",
+          "description": "明るいところが苦手な深海ザメの女の子アバター。ケレピと共通素体。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_b2ef6a68-8327-4607-b73e-eb31679f211f",
+      "name": "Lemonade（レモネード）",
+      "author": "KOKODOT",
+      "description": "ローポリで可愛い小さなエルフの女の子のオリジナル3Dモデル。",
+      "boothId": "6460090",
+      "releaseYear": 2025,
+      "releaseDate": "2025/01/05",
+      "tags": [
+        "エルフ",
+        "ローポリ"
+      ],
+      "variants": [
+        {
+          "id": "avtr_b2ef6a68-8327-4607-b73e-eb31679f211f",
+          "label": "通常",
+          "description": "ローポリで可愛い小さなエルフの女の子のオリジナル3Dモデル。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_526e0206-7469-4356-9f72-fbd15156b448",
+      "name": "マスカ -Musca-",
+      "author": "COMESHOP",
+      "description": "動く表情・叩ける・ほっぺを引っぱれる・落とし物ギミック搭載のネズミモチーフアバター。",
+      "boothId": "7707297",
+      "releaseYear": 2025,
+      "releaseDate": "2025/12/12",
+      "tags": [
+        "ネズミ",
+        "もちふぃった〜"
+      ],
+      "variants": [
+        {
+          "id": "avtr_526e0206-7469-4356-9f72-fbd15156b448",
+          "label": "通常",
+          "description": "動く表情・叩ける・ほっぺを引っぱれる・落とし物ギミック搭載のネズミモチーフアバター。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_c814e00d-6675-4db0-9258-7e9f70491aec",
+      "name": "ポタマ / POTAMA",
+      "author": "ぷちょんとこ",
+      "description": "動く表情やライト・足跡・カバ乗りギミックを搭載したもちふぃった〜対応アバター。",
+      "boothId": "7841713",
+      "releaseYear": 2026,
+      "releaseDate": "2026/01/12",
+      "tags": [
+        "もちふぃった〜"
+      ],
+      "variants": [
+        {
+          "id": "avtr_c814e00d-6675-4db0-9258-7e9f70491aec",
+          "label": "通常",
+          "description": "動く表情やライト・足跡・カバ乗りギミックを搭載したもちふぃった〜対応アバター。"
+        },
+        {
+          "id": "avtr_39156f87-3f05-4ac2-9b6b-fa4cd45f6ef0",
+          "label": "タイプ2",
+          "description": "動く表情やライト・足跡・カバ乗りギミックを搭載したもちふぃった〜対応アバター。"
+        },
+        {
+          "id": "avtr_5ac322a6-29e8-4fe3-8a3d-5747b94d4eb2",
+          "label": "タイプ3",
+          "description": "動く表情やライト・足跡・カバ乗りギミックを搭載したもちふぃった〜対応アバター。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_60ad2949-0975-405d-8928-a62562ab259e",
+      "name": "ロポリこん Renewal 2024",
+      "author": "みどりの森°　MIDORI NO MORI°",
+      "description": "みどりの森°制作の定番デフォルメ狐耳アバター「ロポリこん」2024リニューアル版。Quest対応。",
+      "boothId": "5794230",
+      "releaseYear": 2024,
+      "releaseDate": "2024/06/15",
+      "tags": [
+        "Quest対応",
+        "狐"
+      ],
+      "variants": [
+        {
+          "id": "avtr_60ad2949-0975-405d-8928-a62562ab259e",
+          "label": "通常",
+          "description": "みどりの森°制作の定番デフォルメ狐耳アバター「ロポリこん」2024リニューアル版。Quest対応。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_127dcbff-6e70-4a20-8d98-57d6d5185cf2",
+      "name": "ティグリなす Renewal 2024",
+      "author": "みどりの森°　MIDORI NO MORI°",
+      "description": "みどりの森°制作のデフォルメアバター「ティグリなす」2024リニューアル版。Quest対応。",
+      "boothId": "6087173",
+      "releaseYear": 2025,
+      "releaseDate": "2025/02/23",
+      "tags": [
+        "Quest対応"
+      ],
+      "variants": [
+        {
+          "id": "avtr_127dcbff-6e70-4a20-8d98-57d6d5185cf2",
+          "label": "通常",
+          "description": "みどりの森°制作のデフォルメアバター「ティグリなす」2024リニューアル版。Quest対応。"
+        },
+        {
+          "id": "avtr_baacaffd-b3b5-42ea-a729-f40b8844ab1f",
+          "label": "タイプ2",
+          "description": "みどりの森°制作のデフォルメアバター「ティグリなす」2024リニューアル版。Quest対応。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_5fa23afd-da9d-4d70-8255-075b487ae158",
+      "name": "Nochica -ノーチカ-",
+      "author": "Sisters!",
+      "description": "はむけつ制作の吸血鬼の女の子（1000歳↑）アバター。もちふぃった〜対応。",
+      "boothId": "7363489",
+      "releaseYear": 2025,
+      "releaseDate": "2025/10/18",
+      "tags": [
+        "吸血鬼",
+        "もちふぃった〜"
+      ],
+      "variants": [
+        {
+          "id": "avtr_5fa23afd-da9d-4d70-8255-075b487ae158",
+          "label": "通常",
+          "description": "はむけつ制作の吸血鬼の女の子（1000歳↑）アバター。もちふぃった〜対応。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_f9f467ca-170a-45ce-b6fd-9d78c0bed1a0",
+      "name": "ぽんとちゅね pon&chune",
+      "author": "Sisters!",
+      "description": "はむけつ制作のちびキャラ2体セット「ぽんとちゅね」。",
+      "boothId": "5335595",
+      "releaseYear": 2023,
+      "releaseDate": "2023/12/20",
+      "tags": [
+        "ちびキャラ",
+        "ちびケモ"
+      ],
+      "variants": [
+        {
+          "id": "avtr_f9f467ca-170a-45ce-b6fd-9d78c0bed1a0",
+          "label": "通常",
+          "description": "はむけつ制作のちびキャラ2体セット「ぽんとちゅね」。"
+        },
+        {
+          "id": "avtr_3febaa36-4ef6-4f74-a34d-500118db350a",
+          "label": "タイプ2",
+          "description": "はむけつ制作のちびキャラ2体セット「ぽんとちゅね」。"
+        }
+      ]
+    },
+    {
+      "id": "avtr_3cca9183-a5aa-4d06-8c34-8d7f174867ef",
+      "name": "シャミ -shami-",
+      "author": "Sisters!",
+      "description": "はむけつ制作の小さなサメの子アバター。もちふぃった〜対応。",
+      "boothId": "8328967",
+      "releaseYear": 2026,
+      "releaseDate": "2026/05/09",
+      "tags": [
+        "サメ",
+        "もちふぃった〜"
+      ],
+      "variants": [
+        {
+          "id": "avtr_3cca9183-a5aa-4d06-8c34-8d7f174867ef",
+          "label": "通常",
+          "description": "はむけつ制作の小さなサメの子アバター。もちふぃった〜対応。"
         }
       ]
     }
